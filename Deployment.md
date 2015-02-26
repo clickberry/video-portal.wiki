@@ -7,3 +7,9 @@ More information about Azure deployment can be found in [deployment documentatio
 ## Notes
 
 Required [Azure and 3-rd party services](Technical Infrastructure) should be created before [*Portal*](Portal) and [*Link Tracker*](Link Tracker) deployment.
+
+# Portal
+*Portal* service deployed as cloud service package.
+
+# Link Tracker
+*Link Tracker* service deployed as cloud service package.
