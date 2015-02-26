@@ -13,4 +13,4 @@ Azure ACS used for managing different authorization protocols and provides Singl
 
 ## Facebook
 Configure Facebook app as follows:
-![](images/facebook-basic.png)
+![](blob/master/wiki/images/facebook-basic.png)
