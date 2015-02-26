@@ -1,7 +1,7 @@
 #Overview
 This page describes required [Azure Storage services](http://azure.microsoft.com/en-us/services/storage/).
 
-In all of operations used only Blob Storages for storing and delivering static files.
+In all operations used Blob Storages only for storing and delivering static files.
 
 #CDN
 One storage account with Azure CDN endpoint used for delivering static files like player files and images.
