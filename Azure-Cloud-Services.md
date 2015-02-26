@@ -47,3 +47,29 @@ Install mono & curl:
     sudo apt-get update
     sudo apt-get -y install mono-complete
     sudo apt-get -y install curl
+
+Install K Version Manager (KVM) & latest K Runtime Environment (KRE):
+
+    curl -sSL https://raw.githubusercontent.com/aspnet/Home/master/kvminstall.sh | sh && source ~/.kre/kvm/kvm.sh
+    kvm upgrade
+
+Allow KVM download data from MS KRE repositories:
+
+    sudo certmgr -ssl -m https://go.microsoft.com
+    sudo certmgr -ssl -m https://nugetgallery.blob.core.windows.net
+    sudo certmgr -ssl -m https://nuget.org
+    mozroots --import --sync
+
+Fix libuv links for Linux (run as su):
+
+    sudo apt-get -qqy install \
+        autoconf \
+        automake \
+        build-essential \
+        libtool
+    LIBUV_VERSION=1.0.0-rc2 \
+        && curl -sSL https://github.com/joyent/libuv/archive/v${LIBUV_VERSION}.tar.gz | tar zxfv - -C /usr/local/src \
+        && cd /usr/local/src/libuv-$LIBUV_VERSION \
+        && sh autogen.sh && ./configure && make && make install \
+        && rm -rf /usr/local/src/libuv-$LIBUV_VERSION \
+        && ldconfig
