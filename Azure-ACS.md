@@ -17,3 +17,8 @@ Configure Facebook app as follows:
 ![](../blob/master/wiki/images/facebook-basic.png?raw=true)
 
 ![](../blob/master/wiki/images/facebook-advanced.png?raw=true)
+
+## Twitter
+Configure Twitter app as follows:
+
+![](../blob/master/wiki/images/twitter-settings.png?raw=true)
