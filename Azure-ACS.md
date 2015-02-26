@@ -22,3 +22,8 @@ Configure Facebook app as follows:
 Configure Twitter app as follows:
 
 ![](../blob/master/wiki/images/twitter-settings.png?raw=true)
+
+## VK
+Configure VK app as follows:
+
+![](../blob/master/wiki/images/vk-settings.png?raw=true)
