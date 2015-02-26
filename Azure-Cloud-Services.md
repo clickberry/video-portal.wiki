@@ -31,4 +31,4 @@ For production used replica set with two nodes and an arbiter, for testing purpo
 Type | Nodes | Arbiter
 :--- | :--- | :---
 Production | 2 x A2 | 1 x A1
-Testing | 1 x A2 | ---
+Testing | 1 x A2 | -
