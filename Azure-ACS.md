@@ -6,10 +6,10 @@ Azure ACS used for managing different authorization protocols and provides Singl
 
 # Configuration
 
-* [Facebook](#Facebook)
-* [Twitter](#Twitter)
-* [VK](#VK)
-* [Google](#Google)
+* [Facebook](#facebook)
+* [Twitter](#twitter)
+* [VK](#vk)
+* [Google](#google)
 
 ## Facebook
 Configure Facebook app as follows:
