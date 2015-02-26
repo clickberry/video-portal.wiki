@@ -27,3 +27,8 @@ Configure Twitter app as follows:
 Configure VK app as follows:
 
 ![](../blob/master/wiki/images/vk-settings.png?raw=true)
+
+## Google
+Configure Google app as follows:
+
+![](../blob/master/wiki/images/google-settings.png?raw=true)
