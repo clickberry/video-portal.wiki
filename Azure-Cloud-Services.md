@@ -32,3 +32,18 @@ Type | Nodes | Arbiter
 :--- | :--- | :---
 Production | 2 x A2 | 1 x A1
 Testing | 1 x A2 | -
+
+# ASP.NET vNext on Linux
+
+ASP.NET vNext installation on Ubuntu Linux.
+
+## Infrastructure installation
+
+Install mono & curl:
+
+    wget http://download.mono-project.com/repo/xamarin.gpg
+    sudo apt-key add xamarin.gpg
+    echo "deb http://download.mono-project.com/repo/debian wheezy main" | sudo tee --append /etc/apt/sources.list.d/mono-xamarin.list
+    sudo apt-get update
+    sudo apt-get -y install mono-complete
+    sudo apt-get -y install curl
