@@ -3,3 +3,13 @@
 Portal allows users perform authentication with social networks (OpenID, OAuth) and this workflow controlled by [Azure Access Control Service](http://azure.microsoft.com/en-us/documentation/articles/active-directory-dotnet-how-to-use-access-control/) (ACS).
 
 Azure ACS used for managing different authorization protocols and provides Single sign-on (SSO).
+
+# Configuration
+
+* Facebook
+* Twitter
+* VK
+* Google
+
+## Facebook
+Configure Facebook app as follows:
