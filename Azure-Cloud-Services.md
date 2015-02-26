@@ -21,3 +21,14 @@ Type | Front-end | Middle-end
 :--- | :--- | :---
 Production | 2 x A2 | 1 x A1
 Testing | 1 x A2 | 1 x A1
+
+#MongoDB
+
+Following table describes typical instances within MongoDB cloud service with manually deployed VMs.
+
+For production used replica set with two nodes and an arbiter, for testing purposes used one node deployment.
+
+Type | Nodes | Arbiter
+:--- | :--- | :---
+Production | 2 x A2 | 1 x A1
+Testing | 1 x A2 | -
