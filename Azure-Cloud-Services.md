@@ -9,6 +9,6 @@ Within cloud service may be deployed as application package and manually created
 Following table describes typical instances within Portal cloud service deployed as *application package*.
 
 Type | Front-end | Middle-end | Back-end
---- | --- | --- | ---
+:--- | :--- | :--- | :---
 Production | 2 x A3 | 1 x A1 | 2 x A2
 Testing | 1 x A3 | 1 x A1 | 1 x A2
