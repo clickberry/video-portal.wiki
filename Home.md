@@ -1,9 +1,9 @@
 Welcome to the Clickberry Video Portal wiki!
 
 * [Technical Infrastructure](Technical Infrastructure)
-* Deployment
-* Development
-* Persistence
-* Portal
-* Link Tracker
+* [Deployment](Deployment)
+* [Development](Development)
+* [Persistence](Persistence)
+* [Portal](Portal)
+* [Link Tracker](Link Tracker)
 
