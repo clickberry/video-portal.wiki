@@ -12,3 +12,12 @@ Type | Front-end | Middle-end | Back-end
 :--- | :--- | :--- | :---
 Production | 2 x A3 | 1 x A1 | 2 x A2
 Testing | 1 x A3 | 1 x A1 | 1 x A2
+
+#Link Tracker
+
+Following table describes typical instances within Link Tracker cloud service deployed as *application package*.
+
+Type | Front-end | Middle-end
+:--- | :--- | :---
+Production | 2 x A2 | 1 x A1
+Testing | 1 x A2 | 1 x A1
