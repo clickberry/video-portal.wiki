@@ -11,8 +11,33 @@ http://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-n
 Download [Windows Azure CLI.](https://github.com/WindowsAzure/azure-sdk-tools-xplat)
 
 ## Development / Testing
-**Create affinity group if not exists:**
-`
+Create affinity group if not exists:
+```
 azure account affinity-group create -l "West Europe" -d "Test Web Services" Netherlands
-`
+```
 
+Create storages:
+```
+azure storage account create -a Netherlands -d "Disks for Test Cassandra" --disable-geoReplication clickcastest
+```
+
+**Create Virtual Network:**
+```
+azure network vnet create --subnet-name VMs --location "West US" CassandraTestNetwork
+```
+
+To create ssh key-based VM we should use "From Gallery" option and use public key. Key could be generated like that:
+```
+openssl req -x509 -nodes -days 3650 -newkey rsa:2048 -keyout cassandra.key -out cassandra.pem
+```
+
+Create **first Cassandra node**, attach drives & endpoints:
+```
+azure vm create --affinity-group Netherlands --blob-url http://clickcastest.blob.core.windows.net/vhds/clickcastest1.vhd --vm-size medium --vm-name clickcastest1 --ssh 22001 --ssh-cert ./cassandra.pem --no-ssh-password --virtual-network-name CassandraTestNetwork --subnet-names VMs clickcastest1 5112500ae3b842c8b9c604889f8753c3__OpenLogic-CentOS-65-20140606 casuser
+azure vm disk attach-new clickcastest1 500 https://clickcastest.blob.core.windows.net/vhds/clickcastest1-data1.vhd
+azure vm disk attach-new clickcastest1 500 https://clickcastest.blob.core.windows.net/vhds/clickcastest1-data2.vhd
+azure vm disk attach-new clickcastest1 500 https://clickcastest.blob.core.windows.net/vhds/clickcastest1-data3.vhd
+azure vm disk attach-new clickcastest1 500 https://clickcastest.blob.core.windows.net/vhds/clickcastest1-data4.vhd
+azure vm endpoint create -n Thift clickcastest1 9160 9160
+azure vm endpoint create -n CQL clickcastest1 9042 9042
+```
