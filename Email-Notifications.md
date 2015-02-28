@@ -20,7 +20,7 @@ Other / Web | `REGISTRATION` |  |  | `CLIENT ACTIVATION` | `PAYMENT COMPLETED` `
 # Templates
 Name | Link
 :-- | :---
-`REGISTRATION` | [UserRegistration.html](..//blob/master/Source/FrontEnd/Portal.Resources/Emails/UserRegistration.html?raw=true)
+`REGISTRATION` | [UserRegistration.html](..//blob/master/Source/FrontEnd/Portal.Resources/Emails/UserRegistration.html)
 `IMAGESHACK REGISTRATION` | UserRegistrationImageshack.html
 `FIRST TAG` | ProjectFirstTagger.html
 `FIRST PROJECT` | ProjectFirstCic.html
