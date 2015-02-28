@@ -21,7 +21,7 @@ TCP 7199 for JMX (cluster configuration)
 ```
 
 ## VMs configuration:
-**Attach data disks for VMs (via Azure Management Portal) and mount them:**
+### Attach data disks for VMs (via Azure Management Portal) and mount them:
 ```
 sudo fdisk /dev/sdc
 n
@@ -38,14 +38,15 @@ echo '/dev/sdc1 /mnt/datadrive ext4 defaults,noatime,nodiratime 0 0' | sudo tee 
 sudo e2label /dev/sdc1 /mnt/datadrive
 ```
 
-**Install Java:**
+### Install Java:
 ```
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
 sudo apt-get install oracle-java8-installer
 ```
 
-**Install Cassandra:** http://www.datastax.com/documentation/cassandra/2.0/cassandra/install/installDeb_t.html
+### Install Cassandra:
+http://www.datastax.com/documentation/cassandra/2.0/cassandra/install/installDeb_t.html
 ```
 echo "deb http://debian.datastax.com/community stable main" | sudo tee -a /etc/apt/sources.list.d/cassandra.sources.list
 curl -L http://debian.datastax.com/debian/repo_key | sudo apt-key add -
@@ -54,7 +55,7 @@ sudo apt-get install dsc20
 sudo service cassandra stop
 ```
 
-**Create data directories:**
+### Create data directories:
 ```
 sudo mkdir -p /mnt/datadrive/lib/cassandra
 sudo chown -R cassandra:cassandra /mnt/datadrive/lib/cassandra
@@ -64,7 +65,7 @@ sudo mkdir -p /var/log/cassandra
 sudo chown -R cassandra:cassandra /var/log/cassandra
 ```
 
-**Configure Cassandra: **
+### Configure Cassandra:
 ```
 cd /etc/cassandra
 sudo nano cassandra.yaml
@@ -90,7 +91,7 @@ seeds: <public_ip1>,<public_ip2>
 listen_address: 
 ```
 
-**Pp for broadcasting to other nodes:**
+**Ip for broadcasting to other nodes:**
 ```
 broadcast_address: <public_ip1>/<public_ip2>/<public_ip3>
 ```
@@ -105,19 +106,19 @@ rpc_address: 0.0.0.0
 rpc_server_type: hsha
 ```
 
-**restart Cassandra on each node**
+### Restart Cassandra on each node:
 ```
 sudo rm -rf /mnt/datadrive/lib/cassandra/data/system/*
 sudo service cassandra start
 ```
 
-**validate cluster installation:**
+### Validate cluster installation:
 ```
 nodetool status
 nodetool info
 ```
 
-**validate cluster performance:**
+### validate cluster performance:
 ```
 cassandra-stress [-d ip1,ip2,ip3] [--operation INSERT|READ] [--consistency-level ONE|ALL|QUORUM]
 ```
