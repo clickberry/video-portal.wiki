@@ -21,7 +21,7 @@ Create storages:
 azure storage account create -a Netherlands -d "Disks for Test Cassandra" --disable-geoReplication clickcastest
 ```
 
-**Create Virtual Network:**
+Create Virtual Network:
 ```
 azure network vnet create --subnet-name VMs --location "West US" CassandraTestNetwork
 ```
