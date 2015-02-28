@@ -10,8 +10,10 @@ CassandraNetwork
 
 ### Create VMs in separate cloud services:
 
-OS: Ubuntu
-Network: CassandraNetwork
+OS: `Ubuntu`
+
+Network: `CassandraNetwork`
+
 Virtual machines: 
 * clickstats1.cloudapp.net (*\<private_ip1\>*, *\<public_ip1\>*), 
 * clickstats2.cloudapp.net (*\<private_ip2\>*, *\<public_ip2\>*), 
