@@ -116,4 +116,7 @@ mongodb://user:{user-pwd}@clickmongotest.cloudapp.net/clickberry
 
 # Replica Set with Primary, Secondary and Arbiter
 References:
-* [](http://docs.mongodb.org/manual/replication/)
+* [http://docs.mongodb.org/manual/replication/](http://docs.mongodb.org/manual/replication/)
+* [http://docs.mongodb.org/ecosystem/tutorial/install-mongodb-on-linux-in-azure/](http://docs.mongodb.org/ecosystem/tutorial/install-mongodb-on-linux-in-azure/)
+
+Production deployment of mongodb should use replication to improve data availability.
