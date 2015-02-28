@@ -120,3 +120,4 @@ References:
 * [http://docs.mongodb.org/ecosystem/tutorial/install-mongodb-on-linux-in-azure/](http://docs.mongodb.org/ecosystem/tutorial/install-mongodb-on-linux-in-azure/)
 
 Production deployment of mongodb should use replication to improve data availability.
+![](../blob/master/wiki/images/replica-set-primary-with-secondary-and-arbiter.png?raw=true)
