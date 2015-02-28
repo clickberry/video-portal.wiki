@@ -22,13 +22,13 @@ Name | Link
 :-- | :---
 `REGISTRATION` | [UserRegistration.html](../blob/master/Source/FrontEnd/Portal.Resources/Emails/UserRegistration.html)
 `IMAGESHACK REGISTRATION` | [UserRegistrationImageshack.html](../blob/master/Source/FrontEnd/Portal.Resources/Emails/UserRegistrationImageshack.html)
-`FIRST TAG` | ProjectFirstTagger.html
-`FIRST PROJECT` | ProjectFirstCic.html
-`PASSWORD RECOVERY` | UserRecovery.html
-`CLIENT ACTIVATION` | ClientActivation.html
-`PAYMENT COMPLETED` | PaymentCompleted.html
-`PAYMENT FAILED` | PaymentFailed.html
-`PAYMENT REFUNDED` | PaymentRefunded.html
+`FIRST TAG` | [ProjectFirstTagger.html](../blob/master/Source/FrontEnd/Portal.Resources/Emails/ProjectFirstTagger.html)
+`FIRST PROJECT` | [ProjectFirstCic.html](../blob/master/Source/FrontEnd/Portal.Resources/Emails/ProjectFirstCic.html)
+`PASSWORD RECOVERY` | [UserRecovery.html](../blob/master/Source/FrontEnd/Portal.Resources/Emails/UserRecovery.html)
+`CLIENT ACTIVATION` | [ClientActivation.html](../blob/master/Source/FrontEnd/Portal.Resources/Emails/ClientActivation.html)
+`PAYMENT COMPLETED` | [PaymentCompleted.html](../blob/master/Source/FrontEnd/Portal.Resources/Emails/PaymentCompleted.html)
+`PAYMENT FAILED` | [PaymentFailed.html](../blob/master/Source/FrontEnd/Portal.Resources/Emails/PaymentFailed.html)
+`PAYMENT REFUNDED` | [PaymentRefunded.html](../blob/master/Source/FrontEnd/Portal.Resources/Emails/PaymentRefunded.html)
 
 # Limitations
 * We can send e-mails to user with ip account only if he once provided us with his e-mail address via token or attached e-mail address to his account.
