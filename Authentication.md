@@ -41,3 +41,28 @@ cbac | Used for extension user identification. | No | <ul><li>[Persistent](http:
 cbat | Used for users authentication. | Yes | <ul><li>[Persistent](http://en.wikipedia.org/wiki/HTTP_cookie#Persistent_cookie), 2 weeks</li><li>[Session](http://en.wikipedia.org/wiki/HTTP_cookie#Session_cookie)</li></ul>
 cbroles | Used by SPAs for proper rendering | No | <ul><li>[Persistent](http://en.wikipedia.org/wiki/HTTP_cookie#Persistent_cookie), 2 weeks</li><li>[Session](http://en.wikipedia.org/wiki/HTTP_cookie#Session_cookie)</li></ul>
 cbuid | Used for anonymous user tracking. | Yes | <ul><li>[Persistent](http://en.wikipedia.org/wiki/HTTP_cookie#Persistent_cookie), 2999 years</li></ul>
+
+### Cookies lifecycle
+
+#### cbuid
+This cookie should be always presented in the HTTP request. It identifies unique browser which accesses Portal services and not associated with any user.
+
+It is persistent cookie which expiration defined as a 2999 year.
+
+#### cbat / cbac
+
+This cookies identifies authenticated user which accessed Portal. *cbat* used at the server side, *cbac* at the client side (JavaScript).
+
+If user logging in via Portal web interface and checked *Keep me logged in* then cookies will be persistent for a 2 weeks starting with a log in moment.
+
+In the other cases cookies will be session and its expiration controlled by browser.
+
+## Headers
+
+Client applications can be authorized by using bearer tokens. It can be retrieved in response messages while authentication.
+
+This token can be appended in request message like that:
+
+```
+Authorization: Bearer imSXTs2OqSrGWzsFQhIXziFCO3rF...
+```
