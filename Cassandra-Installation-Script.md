@@ -70,31 +70,31 @@ azure vm endpoint create -n CQL clickcastest3 9042 9042
 
 ## Install Cassandra on each Node
 
-### Run installation script:
+Run installation script:
 ```
 wget -O cassandra-install.sh http://clickci.blob.core.windows.net/distr/install-cassandra.sh && chmod a+x cassandra-install.sh
 sudo sh cassandra-install.sh
 ```
 
-### Enter the script mode:
+Enter the script mode:
 Run on shell of the **first node** after cluster initialization
 ```
 cqlsh -u cassandra -p cassandra
 ```
 
-### Configure auth replication & create a new superuser:
+Configure auth replication & create a new superuser:
 ```
 ALTER KEYSPACE system_auth WITH REPLICATION =  {'class' : 'SimpleStrategy', 'replication_factor' : 3};
 CREATE USER casadmin WITH PASSWORD '%password%' SUPERUSER;
 exit
 ```
 
-### Reconnect:
+Reconnect:
 ```
 cqlsh -u casadmin -p %password%
 ```
 
-### Drop default superadmin:
+Drop default superadmin:
 ```
 DROP USER cassandra;
 ```
