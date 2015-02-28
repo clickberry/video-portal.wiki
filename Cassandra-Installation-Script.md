@@ -6,7 +6,7 @@ http://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-n
 
 ![](https://wacomdpsstablestorage.blob.core.windows.net/articlesmedia/uacom.azurewebsites.net/en-us/documentation/articles/virtual-machines-linux-nodejs-running-cassandra/20140529092832/cassandra-linux1.png)
 
-**Username:** casuser
+**Username:** `casuser`
 
 Download [Windows Azure CLI.](https://github.com/WindowsAzure/azure-sdk-tools-xplat)
 
