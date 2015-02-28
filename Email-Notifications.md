@@ -18,3 +18,20 @@ Daily Motion Extension | `REGISTRATION` |  | `PASSWORD RECOVERY` |  |
 Other / Web | `REGISTRATION` |  |  | `CLIENT ACTIVATION` | `PAYMENT COMPLETED` `PAYMENT FAILED` `PAYMENT REFUNDED`
 
 # Templates
+Name | Link
+:-- | :---
+`REGISTRATION` | UserRegistration.html
+`IMAGESHACK REGISTRATION` | UserRegistrationImageshack.html
+`FIRST TAG` | ProjectFirstTagger.html
+`FIRST PROJECT` | ProjectFirstCic.html
+`PASSWORD RECOVERY` | UserRecovery.html
+`CLIENT ACTIVATION` | ClientActivation.html
+`PAYMENT COMPLETED` | PaymentCompleted.html
+`PAYMENT FAILED` | PaymentFailed.html
+`PAYMENT REFUNDED` | PaymentRefunded.html
+
+# Limitations
+* We can send e-mails to user with ip account only if he once provided us with his e-mail address via token or attached e-mail address to his account.
+
+# Password Recovery
+Please note, password recovery link lifetime is **15 minutes**.
