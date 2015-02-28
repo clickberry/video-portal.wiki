@@ -121,3 +121,97 @@ References:
 
 Production deployment of mongodb should use replication to improve data availability.
 ![](../blob/master/wiki/images/replica-set-primary-with-secondary-and-arbiter.png?raw=true)
+
+Username: `mongouser`
+
+Download [Windows Azure CLI](https://github.com/WindowsAzure/azure-sdk-tools-xplat).
+
+Create affinity group:
+```
+azure account affinity-group create -l "West US" -d "Production Web Services" California
+```
+
+Create storages:
+```
+azure storage account create -a California -d "Disks for MongoDB" --disable-geoReplication clickmongodb
+```
+
+Create Virtual Network:
+```
+azure network vnet create --subnet-name VMs --affinity-group California CaliforniaNetwork
+```
+
+To create ssh key-based VM we should use "From Gallery" option and use public key. Key could be generated like that:
+```
+openssl req -x509 -nodes -days 3650 -newkey rsa:2048 -keyout private.key -out public.pem
+```
+
+Create Primary MongoDB node:
+```
+azure vm create --affinity-group California --availability-set MongoDB --blob-url http://clickmongodb.blob.core.windows.net/vhds/clickmongo-node1.vhd --vm-size medium --vm-name clickmongo-node1 --ssh 22001 --ssh-cert ./public.pem --no-ssh-password --virtual-network-name CaliforniaNetwork --subnet-names VMs clickmongodb 5112500ae3b842c8b9c604889f8753c3__OpenLogic-CentOS-65-20140121 mongouser
+```
+
+Create Secondary MongoDB node:
+```
+azure vm create --connect --availability-set MongoDB --blob-url http://clickmongodb.blob.core.windows.net/vhds/clickmongo-node2.vhd --vm-size medium --vm-name clickmongo-node2 --ssh 22002 --ssh-cert ./public.pem --no-ssh-password --virtual-network-name CaliforniaNetwork --subnet-names VMs clickmongodb 5112500ae3b842c8b9c604889f8753c3__OpenLogic-CentOS-65-20140121 mongouser
+```
+
+Create MongoDB Arbiter:
+```
+azure vm create --connect --availability-set MongoDB --blob-url http://clickmongodb.blob.core.windows.net/vhds/clickmongo-arbiter.vhd --vm-size extrasmall --vm-name clickmongo-arbiter --ssh 22003 --ssh-cert ./public.pem --no-ssh-password --virtual-network-name CaliforniaNetwork --subnet-names VMs clickmongodb 5112500ae3b842c8b9c604889f8753c3__OpenLogic-CentOS-65-20140121 mongouser
+```
+
+Create and attach drives:
+```
+azure vm disk attach-new clickmongo-node1 300 https://clickmongodb.blob.core.windows.net/vhds/clickmongo-node1-data.vhd
+azure vm disk attach-new clickmongo-node2 300 https://clickmongodb.blob.core.windows.net/vhds/clickmongo-node2-data.vhd
+```
+
+Create TCP endpoints for MongoDB:
+```
+azure vm endpoint create clickmongo-node1 27017 27017
+azure vm endpoint create clickmongo-node2 27018 27018
+```
+
+Connect to each VMs by using git bash:
+```
+ssh -i ./private.key mongouser@clickmongodb.cloudapp.net -p 22001
+```
+
+Set proper hostname (clickmongodb.cloudapp.net):
+```
+sudo nano /etc/sysconfig/network
+sudo hostname clickmongodb.cloudapp.net
+```
+
+Configure each MongoDB instance:
+```
+wget --no-check-certificate https://raw.githubusercontent.com/dtretyakov/waz-mongodb/master/setupMongoNode.sh && chmod a+x ./setupMongoNode.sh && ./setupMongoNode.sh
+```
+
+Add MongoDB administrator & add user to "clickberry" database:
+```
+use admin
+db.createUser({user: "backup", pwd: "{backup-pwd}", roles: [
+  { db: "admin", role: "backup" },
+  { db: "admin", role: "restore" }
+]})
+use clickberry
+db.createUser({user: "user", pwd: "{user-pwd}", roles: [
+  { db: "clickberry", role: "readWrite" }
+]})
+db.createUser({user: "admin", pwd: "{admin-pwd}", roles: [
+  { db: "clickberry", role: "dbAdmin" },
+  { db: "clickberry", role: "userAdmin" }
+]})
+```
+
+As result connection string looks as following:
+```
+mongodb://user:{user-pwd}@clickmongodb.cloudapp.net:27017,clickmongodb.cloudapp.net:27018/clickberry?replicaSet=rs0
+```
+
+To connect to the replica set master, e.g. to watch replica set state by leveraging rs.status() command, we should use following command:
+```
+$ mongo clickmongo-node1/admin -u {user} -p {password}
+```
