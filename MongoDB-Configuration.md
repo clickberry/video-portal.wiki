@@ -115,3 +115,5 @@ mongodb://user:{user-pwd}@clickmongotest.cloudapp.net/clickberry
 ```
 
 # Replica Set with Primary, Secondary and Arbiter
+References:
+* [](http://docs.mongodb.org/manual/replication/)
