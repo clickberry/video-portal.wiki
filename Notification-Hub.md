@@ -13,5 +13,5 @@ References:
 * [Windows Azure Notification Hubs Overview](http://msdn.microsoft.com/en-us/library/windowsazure/jj927170.aspx)
 * [Notification Hubs](http://www.windowsazure.com/en-us/documentation/services/notification-hubs/)
 * [How to use Notification Hubs (.NET)](http://www.windowsazure.com/en-us/develop/net/how-to-guides/service-bus-notification-hubs/)
-
-# Cloud Service Management
+* [iOS](http://www.windowsazure.com/en-us/manage/services/notification-hubs/get-started-notification-hubs-ios/)
+* [Android](http://www.windowsazure.com/en-us/manage/services/notification-hubs/get-started-notification-hubs-android/)
