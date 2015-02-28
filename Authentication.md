@@ -37,4 +37,4 @@ Web applications uses cookie-based authentication. Below presented list of cooki
 
 Name| Description | HttpOnly | Expiration
 :--- | :--- | :--- | :---
-cbac | Used for extension user identification. | No | <ul><li>Persistent, 2 weeks</li><li>Session</li></ul>
+cbac | Used for extension user identification. | No | <ul><li>[Persistent](http://en.wikipedia.org/wiki/HTTP_cookie#Persistent_cookie), 2 weeks</li><li>[Session](http://en.wikipedia.org/wiki/HTTP_cookie#Session_cookie)</li></ul>
