@@ -2,10 +2,10 @@
 Current page provides users management facilities.
 
 # Design
-![My Unicorn](../blob/master/wiki/images/design/user/All_users.png?raw=true)
+![My Unicorn](../blob/master/wiki/images/design/admin/All_users.png?raw=true)
 
 # Layout
-![My Unicorn](../blob/master/wiki/images/design/user/All_users_signs.png?raw=true)
+![My Unicorn](../blob/master/wiki/images/design/admin/All_users_signs.png?raw=true)
 
 ## 1. Дата пикер
 Сортировка списка по дате (выбор периода дат).
