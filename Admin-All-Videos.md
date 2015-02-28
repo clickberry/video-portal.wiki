@@ -2,10 +2,10 @@
 Current page provides interactive videos management facilities.
 
 # Design
-![My Unicorn](../blob/master/wiki/images/design/user/All_videos.png?raw=true)
+![My Unicorn](../blob/master/wiki/images/design/admin/All_videos.png?raw=true)
 
 # Layout
-![My Unicorn](../blob/master/wiki/images/design/user/All_videos_signs.png?raw=true)
+![My Unicorn](../blob/master/wiki/images/design/admin/All_videos_signs.png?raw=true)
 
 ## 1. Title
 Ссылка Title (название видео).
