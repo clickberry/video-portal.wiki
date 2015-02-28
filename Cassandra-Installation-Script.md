@@ -13,30 +13,27 @@ Download [Windows Azure CLI.](https://github.com/WindowsAzure/azure-sdk-tools-xp
 
 Use following steps to configure development or testing environment.
 
-## Create affinity group (if not exists):
+Create affinity group (if not exists):
 ```
 azure account affinity-group create -l "West Europe" -d "Test Web Services" Netherlands
 ```
 
-## Create storages:
+Create storages:
 ```
 azure storage account create -a Netherlands -d "Disks for Test Cassandra" --disable-geoReplication clickcastest
 ```
 
-## Create Virtual Network:
+Create Virtual Network:
 ```
 azure network vnet create --subnet-name VMs --location "West US" CassandraTestNetwork
 ```
 
-## SSH keys
-To create ssh key-based VM we should use "From Gallery" option and use public key. 
-
-Key could be generated like that:
+To create ssh key-based VM we should use "From Gallery" option and use public key. Key could be generated like that:
 ```
 openssl req -x509 -nodes -days 3650 -newkey rsa:2048 -keyout cassandra.key -out cassandra.pem
 ```
 
-## Nodes
+## Create & Configure Cassandra Nodes
 
 Create **first Cassandra node**, attach drives & endpoints:
 ```
@@ -71,7 +68,7 @@ azure vm endpoint create -n Thift clickcastest3 9160 9160
 azure vm endpoint create -n CQL clickcastest3 9042 9042
 ```
 
-## Install Cassandra
+## Install Cassandra on each Node
 
 ### Run installation script:
 ```
