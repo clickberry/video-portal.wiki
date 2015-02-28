@@ -4,6 +4,6 @@ For statistics data used Cassandra cluster.
 
 # Contents
 * [Cassandra Cluster Installation on Windows Azure from Scratch](Cassandra Cluster Installation on Windows Azure from Scratch)
-* [Cassandra Configuration from Image](Cassandra Configuration)
+* [Cassandra Installation Script](Cassandra Installation Script)
 * [MongoDB Backups](MongoDB Backups)
 * [MongoDB Configuration](MongoDB Configuration)
