@@ -10,7 +10,7 @@ OS: Ubuntu
 
 Network: CassandraNetwork
 
-Virtual machines: clickstats1.cloudapp.net (<private_ip1>, <public_ip1>), clickstats2.cloudapp.net (<private_ip2>, <public_ip2>), clickstats3.cloudapp.net (<private_ip3>, <public_ip3>)
+Virtual machines: clickstats1.cloudapp.net (*\<private_ip1\>*, *\<public_ip1\>*), clickstats2.cloudapp.net (*\<private_ip2\>*, *\<public_ip2\>*), clickstats3.cloudapp.net (*\<private_ip3\>*, *\<public_ip3\>*)
 
 **Configure firewall rules for each VM:**
 ```
