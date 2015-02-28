@@ -38,3 +38,6 @@ Web applications uses cookie-based authentication. Below presented list of cooki
 Name| Description | HttpOnly | Expiration
 :--- | :--- | :--- | :---
 cbac | Used for extension user identification. | No | <ul><li>[Persistent](http://en.wikipedia.org/wiki/HTTP_cookie#Persistent_cookie), 2 weeks</li><li>[Session](http://en.wikipedia.org/wiki/HTTP_cookie#Session_cookie)</li></ul>
+cbat | Used for users authentication. | Yes | <ul><li>[Persistent](http://en.wikipedia.org/wiki/HTTP_cookie#Persistent_cookie), 2 weeks</li><li>[Session](http://en.wikipedia.org/wiki/HTTP_cookie#Session_cookie)</li></ul>
+cbroles | Used by SPAs for proper rendering | No | <ul><li>[Persistent](http://en.wikipedia.org/wiki/HTTP_cookie#Persistent_cookie), 2 weeks</li><li>[Session](http://en.wikipedia.org/wiki/HTTP_cookie#Session_cookie)</li></ul>
+cbuid | Used for anonymous user tracking. | Yes | <ul><li>[Persistent](http://en.wikipedia.org/wiki/HTTP_cookie#Persistent_cookie), 2999 years</li></ul>
