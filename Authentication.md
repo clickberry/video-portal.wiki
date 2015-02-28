@@ -35,6 +35,6 @@ ShowSigninPage(
 ## Cookies
 Web applications uses cookie-based authentication. Below presented list of cookies:
 
-Name| Description | Http Only | Expiration
+Name| Description | HttpOnly | Expiration
 :--- | :--- | :--- | :---
 cbac | Used for extension user identification. | No | <ul><li>Persistent, 2 weeks</li><li>Session</li></ul>
