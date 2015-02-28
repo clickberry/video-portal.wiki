@@ -9,6 +9,7 @@ Current page provides users management facilities.
 
 ## 1. Дата пикер
 Сортировка списка по дате (выбор периода дат).
+
 По клику:
 * Открывается календарь 
 
