@@ -10,25 +10,33 @@ http://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-n
 Download [Windows Azure CLI.](https://github.com/WindowsAzure/azure-sdk-tools-xplat)
 
 # Development / Testing
-Create affinity group if not exists:
+
+Use following steps to configure development or testing environment.
+
+## Create affinity group (if not exists):
 ```
 azure account affinity-group create -l "West Europe" -d "Test Web Services" Netherlands
 ```
 
-Create storages:
+## Create storages:
 ```
 azure storage account create -a Netherlands -d "Disks for Test Cassandra" --disable-geoReplication clickcastest
 ```
 
-Create Virtual Network:
+## Create Virtual Network:
 ```
 azure network vnet create --subnet-name VMs --location "West US" CassandraTestNetwork
 ```
 
-To create ssh key-based VM we should use "From Gallery" option and use public key. Key could be generated like that:
+## SSH keys
+To create ssh key-based VM we should use "From Gallery" option and use public key. 
+
+Key could be generated like that:
 ```
 openssl req -x509 -nodes -days 3650 -newkey rsa:2048 -keyout cassandra.key -out cassandra.pem
 ```
+
+## Nodes
 
 Create **first Cassandra node**, attach drives & endpoints:
 ```
