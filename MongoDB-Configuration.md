@@ -109,7 +109,7 @@ Restart mongodb daemon:
 sudo service mongod restart
 ```
 
-As result connection string look as following:
+As result connection string looks as following:
 ```
 mongodb://user:{user-pwd}@clickmongotest.cloudapp.net/clickberry
 ```
