@@ -1,7 +1,6 @@
 # Overview
 Cassandra in the Azure cloud environment may be installed by using following steps.
 
-# Create Instances
 http://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-nodejs-running-cassandra/
 
 ![](https://wacomdpsstablestorage.blob.core.windows.net/articlesmedia/uacom.azurewebsites.net/en-us/documentation/articles/virtual-machines-linux-nodejs-running-cassandra/20140529092832/cassandra-linux1.png)
@@ -10,7 +9,7 @@ http://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-n
 
 Download [Windows Azure CLI.](https://github.com/WindowsAzure/azure-sdk-tools-xplat)
 
-## Development / Testing
+# Development / Testing
 Create affinity group if not exists:
 ```
 azure account affinity-group create -l "West Europe" -d "Test Web Services" Netherlands
@@ -64,33 +63,33 @@ azure vm endpoint create -n Thift clickcastest3 9160 9160
 azure vm endpoint create -n CQL clickcastest3 9042 9042
 ```
 
-### Install Cassandra
+## Install Cassandra
 
-#### Run installation script:
+### Run installation script:
 ```
 wget -O cassandra-install.sh http://clickci.blob.core.windows.net/distr/install-cassandra.sh && chmod a+x cassandra-install.sh
 sudo sh cassandra-install.sh
 ```
 
-#### Enter the script mode:
+### Enter the script mode:
 Run on shell of the **first node** after cluster initialization
 ```
 cqlsh -u cassandra -p cassandra
 ```
 
-#### Configure auth replication & create a new superuser:
+### Configure auth replication & create a new superuser:
 ```
 ALTER KEYSPACE system_auth WITH REPLICATION =  {'class' : 'SimpleStrategy', 'replication_factor' : 3};
 CREATE USER casadmin WITH PASSWORD '%password%' SUPERUSER;
 exit
 ```
 
-#### Reconnect:
+### Reconnect:
 ```
 cqlsh -u casadmin -p %password%
 ```
 
-#### Drop default superadmin:
+### Drop default superadmin:
 ```
 DROP USER cassandra;
 ```
