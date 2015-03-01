@@ -11,12 +11,12 @@ IP Session | /api/accounts/<br/>ipsession | Provides account Windows Azure ACS a
 User Profile | /api/accounts/profile | Provides account profile management. | 2.0.0 | <ul><li>User SPA</li><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul>
 Account Emails | /api/accounts/emails | Provides account e-mail addresses management. | 2.0.20 | <ul><li>User SPA</li><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul>
 Account Recovery | /api/accounts/emails | Provides account password recovery functionality. | 3.2.3 | <ul><li>User SPA</li></ul>
-Social Networks | /api/accounts/ networks | Provides a list of available social networks. | 3.2.25 | <ul><li>User SPA</li><li>Client SPA</li></ul> 
+Social Networks | /api/accounts/<br/>networks | Provides a list of available social networks. | 3.2.25 | <ul><li>User SPA</li><li>Client SPA</li></ul> 
 Profile Memberships | /api/accounts/profile/ memberships | Provides user memberships management. | 3.4.3 | <ul><li>User SPA</li></ul> 
 Projects | /api/projects | Provides projects management facilities. | 2.0.0 | <ul><li>User SPA</li><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul> 
 Projects External | /api/projects/external | Provides ability to create external project in one request | 3.2.0 |  
-Project Video | /api/projects/{id}/video | Provides projects video management. | 2.0.9 | <ul><li>CIC</li><li>Tagger iOS</li></ul> 
-Project Avsx | /api/projects/{id}/avsx | Provides projects avsx management. | 2.0.9 | <ul><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul> 
+Project Video | /api/projects/{id}/<br/>video | Provides projects video management. | 2.0.9 | <ul><li>CIC</li><li>Tagger iOS</li></ul> 
+Project Avsx | /api/projects/{id}/<br/>avsx | Provides projects avsx management. | 2.0.9 | <ul><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul> 
 Project Screenshot | /api/projects/{id}/ screenshot | Provides projects screenshot management. | 2.0.9 | <ul><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul> 
 Project External | /api/projects/{id}/ external | Provides external projects management. | 2.0.22 | <ul><li>Extensions</li></ul> 
 Watch | /api/watch | Provides read only access to the aggregated project entities. | 2.0.14 | <ul><li>User SPA</li><li>Examples SPA</li><li>Tagger iOS</li><li>Extensions</li></ul> 
@@ -32,17 +32,17 @@ Twitter | /api/social/twitter | Provides ability to communicate with Twitter. | 
 Facebook | /api/social/facebook | Provides ability to communicate with Facebook. |  | <ul><li>Extensions</li></ul> 
 Admin Projects | /api/admin/projects | Provides projects management for admins. | 3.1.0 | <ul><li>Admin SPA</li></ul> 
 Admin Users | /api/admin/users | Provides users management for admins. | 3.1.0 | <ul><li>Admin SPA</li></ul> 
-Admin User Projects | /api/admin/users/{id}/ projects | Provides list of user projects for admins. | 3.1.0 | <ul><li>Admin SPA</li></ul> 
+Admin User Projects | /api/admin/users/<br/>{id}/projects | Provides list of user projects for admins. | 3.1.0 | <ul><li>Admin SPA</li></ul> 
 Admin Clients | /api/admin/clients | Provides clients management for administrators. | 3.2.0 | <ul><li>Admin SPA</li></ul> 
-Admin Client Subscriptions | /api/admin/clients/ {clientId}/subscriptions | Provides client's subscription management. | 3.2.0 | <ul><li>Admin SPA</li></ul> 
+Admin Client Subscriptions | /api/admin/clients/<br/>{id}/subscriptions | Provides client's subscription management. | 3.2.0 | <ul><li>Admin SPA</li></ul> 
 Clients | /api/clients | Provides b2b clients management. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Client Payments | /api/clients/payments | Provides functionality for making payments and getting payments history for client company. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Client Charges | /api/clients/charges | Provides functionality for getting charges history for client company. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Client Balance | /api/clients/balance | Provides ability to retrieve accumulative client company balance. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Client Balance Details | /api/clients/balance/ details | Provides ability to retrieve balance details for client company. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Client Subscriptions | /api/clients/subscriptions | Provides subscription management functionality for clients. | 3.2.0 | <ul><li>Client SPA</li></ul> 
-Client Subscription Statistics | /api/clients/subscriptions/ {id}/stats | Provides aggregated by url statistics of redirects for client subscription. | 3.2.0 | <ul><li>Client SPA</li></ul> 
-Client Subscription Url Statistics | /api/clients/subscriptions/ {id}/stats/url | Provides statistics of redirects for specified url for client subscription. | 3.2.0 | <ul><li>Client SPA</li></ul> 
-Client Subscription Statistics by Date | /api/clients/subscriptions/ {id}/stats/group/date | Provides statistics of redirects grouped by date for subscription or for specific url. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+Client Subscription Statistics | /api/clients/subscriptions/<br/>{id}/stats | Provides aggregated by url statistics of redirects for client subscription. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+Client Subscription Url Statistics | /api/clients/subscriptions/<br/>{id}/stats/url | Provides statistics of redirects for specified url for client subscription. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+Client Subscription Statistics by Date | /api/clients/subscriptions/<br/>{id}/stats/group/date | Provides statistics of redirects grouped by date for subscription or for specific url. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Comments | /api/projects/{projectId}/ comments/{commentId} | Provides comments tasks such as adding, getting, editing and deleting comments. | 3.2.0 | <ul><li>User SPA</li></ul> 
 Likes | /api/likes | Provides likes functionality for videos. | 3.3.4 | <ul><li>User SPA</li></ul> 
