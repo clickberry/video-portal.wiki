@@ -1,4 +1,4 @@
-Name | Type | Request | Response | Description | Validations
+Name | Type | Req. | Res. | Description | Validations
 :-- | :-- | :-- | :-- | :-- | :-- 
 Id | String | N/A | + | Gets or sets a identifier. | 
 Name | String | + | + | Gets or sets a name. | <ul><li>Non empty string ("") or not contains only white-space characters</li><li>Length must not be greater than 256 characters.</li></ul> 
