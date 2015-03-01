@@ -3,7 +3,7 @@ Portal Web Services requires authentication. This forces client to provide porta
 # POST
 Logs an user on by e-mail / password pair.
 
-## Request
+### Request
 HTTP | Value
 :-- | :--
 Method | POST
@@ -12,7 +12,7 @@ Content-Type | application/x-www-form-urlencoded
 Body | [Login Data](Login Data DTO)
 
 
-## Response
+### Response
 HTTP | Value
 :-- | :--
 Status Code | <ul><li>200</li><li>400</li><li>403</li></ul>
