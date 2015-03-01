@@ -1,4 +1,4 @@
-Id | Type
+Id | Value
 :-- | :--
 1 | Facebook 
 2 | Google 
