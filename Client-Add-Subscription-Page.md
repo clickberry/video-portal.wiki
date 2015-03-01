@@ -11,4 +11,4 @@ Current page allows Clients to add a new subscription from predefined types.
 Равнозначные кнопки.
 
 По клику:
-* Открывается страница Fill subscription details (https://clickberry.tv/client#/subscriptions/add/step2)
+* Открывается страница Fill subscription details (https://clickberry.tv/clients/subscriptions/add/step2)
