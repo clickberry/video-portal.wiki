@@ -19,3 +19,16 @@ HTTP | Value
 Body | [Authentication Token](Authentication Token DTO)
 
 # DELETE
+Logs an user off.
+
+### Request
+HTTP | Value
+:-- | :--
+Method | DELETE
+URL | /api/accounts/session
+Cookie | cbat
+
+### Response
+HTTP | Value
+:-- | :--
+[Status Code](Status-Codes) | <ul><li>200</li></ul>
