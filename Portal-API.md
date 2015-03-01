@@ -29,7 +29,7 @@ User Roles | /api/users/{id}/roles | Provides user roles management. | 2.0.32 | 
 Users | /api/users | Provides list of users. | 2.x | <ul><li>Admin SPA</li></ul> 
 Push Notifications | /api/notifications | Provides ability to send push notifications. | 2.0.33 | <ul><li>Examples SPA</li></ul> 
 Twitter | /api/social/twitter | Provides ability to communicate with Twitter. | 2.1.0 | <ul><li>Extensions</li></ul> 
-Facebook | /api/social/facebook | Provides ability to communicate with Facebook. | <ul><li>Extensions</li></ul> 
+Facebook | /api/social/facebook | Provides ability to communicate with Facebook. |  | <ul><li>Extensions</li></ul> 
 Admin Projects | /api/admin/projects | Provides projects management for admins. | 3.1.0 | <ul><li>Admin SPA</li></ul> 
 Admin Users | /api/admin/users | Provides users management for admins. | 3.1.0 | <ul><li>Admin SPA</li></ul> 
 Admin User Projects | /api/admin/users/{id}/ projects | Provides list of user projects for admins. | 3.1.0 | <ul><li>Admin SPA</li></ul> 
