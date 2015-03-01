@@ -13,6 +13,9 @@ Body | [Login Data](Login Data DTO)
 
 
 ## Response
-
+HTTP | Value
+:-- | :--
+Status Code | <ul><li>200</li><li>400</li><li>403</li></ul>
+Body | [Authentication Token](Authentication Token DTO)
 
 # DELETE
