@@ -7,11 +7,11 @@ REST API is a conceptual part of Portal. General case of Portal REST API is a bu
 API | Address | Description | Ver. | Apps
 :-- | :-- | :-- | :-- | :-- 
 Session | /api/accounts/session | Provides account e-mail/password authentication. | 2.0.0 | <ul><li>CIC</li></ul> 
-IP Session | /api/accounts/ipsession | Provides account Windows Azure ACS authentication. | 2.0.0 | <ul><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul>
+IP Session | /api/accounts/ ipsession | Provides account Windows Azure ACS authentication. | 2.0.0 | <ul><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul>
 User Profile | /api/accounts/profile | Provides account profile management. | 2.0.0 | <ul><li>User SPA</li><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul>
 Account Emails | /api/accounts/emails | Provides account e-mail addresses management. | 2.0.20 | <ul><li>User SPA</li><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul>
 Account Recovery | /api/accounts/emails | Provides account password recovery functionality. | 3.2.3 | <ul><li>User SPA</li></ul>
-Social Networks | /api/accounts/networks | Provides a list of available social networks. | 3.2.25 | <ul><li>User SPA</li><li>Client SPA</li></ul> 
+Social Networks | /api/accounts/ networks | Provides a list of available social networks. | 3.2.25 | <ul><li>User SPA</li><li>Client SPA</li></ul> 
 Profile Memberships | /api/accounts/profile/ memberships | Provides user memberships management. | 3.4.3 | <ul><li>User SPA</li></ul> 
 Projects | /api/projects | Provides projects management facilities. | 2.0.0 | <ul><li>User SPA</li><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul> 
 Projects External | /api/projects/external | Provides ability to create external project in one request | 3.2.0 |  
