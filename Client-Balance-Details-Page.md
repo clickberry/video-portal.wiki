@@ -38,8 +38,8 @@ Current page allows Client to view list of payments and charges.
 По клику:
 * Открывается страница Add payment
 
-## 5. Payment history
-Ссылка "Payment history".
+## 5. Balance details
+Ссылка "Balance details".
 
 По клику:
 * Открывается страница Balance details
