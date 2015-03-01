@@ -40,7 +40,7 @@ N/A | Not applicable
 * [Link Validation Data](Link Validation Data)
 * [Login Data DTO](Login Data DTO)
 * [Notification DTO](Notification DTO)
-* [Password Recovery Data](Password Recovery Data)
+* [Password Recovery Data DTO](Password Recovery Data DTO)
 * [Portal Role DTO](Portal Role DTO)
 * [Project Access Enum](Project Access Enum)
 * [Project Avsx DTO](Project Avsx DTO)
