@@ -27,4 +27,22 @@ Roles | /api/roles | Provides portal user's roles management. | 2.0.32 | <ul><li
 Users of Role | /api/roles/{id}/users | Provides list of users for concrete role. | 2.0.32 |  
 User Roles | /api/users/{id}/roles | Provides user roles management. | 2.0.32 | <ul><li>Admin SPA</li></ul> 
 Users | /api/users | Provides list of users. | 2.x | <ul><li>Admin SPA</li></ul> 
-
+Push Notifications | /api/notifications | Provides ability to send push notifications. | 2.0.33 | <ul><li>Examples SPA</li></ul> 
+Twitter | /api/social/twitter | Provides ability to communicate with Twitter. | 2.1.0 | <ul><li>Extensions</li></ul> 
+Facebook | /api/social/facebook | Provides ability to communicate with Facebook. | <ul><li>Extensions</li></ul> 
+Admin Projects | /api/admin/projects | Provides projects management for admins. | 3.1.0 | <ul><li>Admin SPA</li></ul> 
+Admin Users | /api/admin/users | Provides users management for admins. | 3.1.0 | <ul><li>Admin SPA</li></ul> 
+Admin User Projects | /api/admin/users/{id}/ projects | Provides list of user projects for admins. | 3.1.0 | <ul><li>Admin SPA</li></ul> 
+Admin Clients | /api/admin/clients | Provides clients management for administrators. | 3.2.0 | <ul><li>Admin SPA</li></ul> 
+Admin Client Subscriptions | /api/admin/clients/ {clientId}/subscriptions | Provides client's subscription management. | 3.2.0 | <ul><li>Admin SPA</li></ul> 
+Clients | /api/clients | Provides b2b clients management. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+Client Payments | /api/clients/payments | Provides functionality for making payments and getting payments history for client company. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+Client Charges | /api/clients/charges | Provides functionality for getting charges history for client company. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+Client Balance | /api/clients/balance | Provides ability to retrieve accumulative client company balance. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+Client Balance Details | /api/clients/balance/ details | Provides ability to retrieve balance details for client company. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+Client Subscriptions | /api/clients/subscriptions | Provides subscription management functionality for clients. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+Client Subscription Statistics | /api/clients/subscriptions/ {id}/stats | Provides aggregated by url statistics of redirects for client subscription. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+Client Subscription Url Statistics | /api/clients/subscriptions/ {id}/stats/url | Provides statistics of redirects for specified url for client subscription. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+Client Subscription Statistics by Date | /api/clients/subscriptions/ {id}/stats/group/date | Provides statistics of redirects grouped by date for subscription or for specific url. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+Comments | /api/projects/{projectId}/ comments/{commentId} | Provides comments tasks such as adding, getting, editing and deleting comments. | 3.2.0 | <ul><li>User SPA</li></ul> 
+Likes | /api/likes | Provides likes functionality for videos. | 3.3.4 | <ul><li>User SPA</li></ul> 
