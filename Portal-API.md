@@ -44,7 +44,7 @@ Client Subscriptions | /api/clients/<br/>subscriptions | Provides subscription m
 Client Subscription Statistics | /api/clients/<br/>subscriptions/{id}/<br/>stats | Provides aggregated by url statistics of redirects for client subscription. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Client Subscription Url Statistics | /api/clients/<br/>subscriptions/{id}/<br/>stats/url | Provides statistics of redirects for specified url for client subscription. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Client Subscription Statistics by Date | /api/clients/<br/>subscriptions/{id}/<br/>stats/group/date | Provides statistics of redirects grouped by date for subscription or for specific url. | 3.2.0 | <ul><li>Client SPA</li></ul> 
-Comments | /api/projects/{projectId}/ comments/{commentId} | Provides comments tasks such as adding, getting, editing and deleting comments. | 3.2.0 | <ul><li>User SPA</li></ul> 
+Comments | /api/projects/{id}/<br/>comments/{cid} | Provides comments tasks such as adding, getting, editing and deleting comments. | 3.2.0 | <ul><li>User SPA</li></ul> 
 Likes | /api/likes | Provides likes functionality for videos. | 3.3.4 | <ul><li>User SPA</li></ul> 
 Dislikes | /api/dislikes | Provides dislikes functionality for videos. | 3.3.18 | <ul><li>User SPA</li></ul> 
 Views | /api/views | Provides video views counter functionality. | 3.3.4 | <ul><li>User SPA</li></ul> 
