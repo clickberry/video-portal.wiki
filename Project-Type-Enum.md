@@ -1,4 +1,4 @@
-Id | Type 
+Id | Value
 :-- | :-- 
 0 | None
 1 | Project
