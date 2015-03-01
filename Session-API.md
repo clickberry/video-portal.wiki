@@ -1,0 +1,18 @@
+Portal Web Services requires authentication. This forces client to provide portal server with user credentials.
+
+# POST
+Logs an user on by e-mail / password pair.
+
+## Request
+HTTP | Value
+:-- | :--
+Method | POST
+URL | /api/accounts/session
+Content-Type | application/x-www-form-urlencoded
+Body | [Login Data](Login Data DTO)
+
+
+## Response
+
+
+# DELETE
