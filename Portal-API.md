@@ -52,3 +52,21 @@ Trends | /api/watch/trends | Provides trends data for a videos. | 3.3.4 | <ul><l
 Abuse | /api/abuse | Provides abuse reporting functionality for videos. | 3.3.14 | <ul><li>User SPA</li></ul> 
 Followers | /api/followers | Provide followers functionality for users. | 3.4.x | <ul><li>User SPA</li></ul> 
 Following | /api/following | Prove following functionality for users. | 3.4.x | <ul><li>User SPA</li></ul> 
+
+# Override Request Method
+If your firewall or client policy does not allow PUT or DELETE methods, then do an HTTP POST and set the method override header as follows:
+```
+X-HTTP-Method-Override: DELETE
+```
+
+# Override User-Agent Header
+User-Agent header can be overridden by using `ua` query string parameter:
+```
+{request_uri}?ua={new_value}
+```
+
+# Content Negotiation
+Response format can be changed via Accept HTTP header as follows:
+```
+Accept: application/json
+```
