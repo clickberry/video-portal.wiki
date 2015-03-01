@@ -40,10 +40,10 @@ Client Payments | /api/clients/payments | Provides functionality for making paym
 Client Charges | /api/clients/charges | Provides functionality for getting charges history for client company. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Client Balance | /api/clients/balance | Provides ability to retrieve accumulative client company balance. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Client Balance Details | /api/clients/balance/ details | Provides ability to retrieve balance details for client company. | 3.2.0 | <ul><li>Client SPA</li></ul> 
-Client Subscriptions | /api/clients/subscriptions | Provides subscription management functionality for clients. | 3.2.0 | <ul><li>Client SPA</li></ul> 
-Client Subscription Statistics | /api/clients/subscriptions/<br/>{id}/stats | Provides aggregated by url statistics of redirects for client subscription. | 3.2.0 | <ul><li>Client SPA</li></ul> 
-Client Subscription Url Statistics | /api/clients/subscriptions/<br/>{id}/stats/url | Provides statistics of redirects for specified url for client subscription. | 3.2.0 | <ul><li>Client SPA</li></ul> 
-Client Subscription Statistics by Date | /api/clients/subscriptions/<br/>{id}/stats/group/date | Provides statistics of redirects grouped by date for subscription or for specific url. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+Client Subscriptions | /api/clients/<br/>subscriptions | Provides subscription management functionality for clients. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+Client Subscription Statistics | /api/clients/<br/>subscriptions/{id}/<br/>stats | Provides aggregated by url statistics of redirects for client subscription. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+Client Subscription Url Statistics | /api/clients/<br/>subscriptions/{id}/<br/>stats/url | Provides statistics of redirects for specified url for client subscription. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+Client Subscription Statistics by Date | /api/clients/<br/>subscriptions/{id}/<br/>stats/group/date | Provides statistics of redirects grouped by date for subscription or for specific url. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Comments | /api/projects/{projectId}/ comments/{commentId} | Provides comments tasks such as adding, getting, editing and deleting comments. | 3.2.0 | <ul><li>User SPA</li></ul> 
 Likes | /api/likes | Provides likes functionality for videos. | 3.3.4 | <ul><li>User SPA</li></ul> 
 Dislikes | /api/dislikes | Provides dislikes functionality for videos. | 3.3.18 | <ul><li>User SPA</li></ul> 
