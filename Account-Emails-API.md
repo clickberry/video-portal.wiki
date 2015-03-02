@@ -1,7 +1,7 @@
 Provides account e-mail addresses management.
 
 # POST
-Sets a e-mail address to the current account.
+Sets or updates a e-mail address to the current account.
 
 ### Request
 HTTP | Value
