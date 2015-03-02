@@ -45,7 +45,7 @@ Add the record when user successfully login through `/index`, `/account/login`, 
 Name | Type | Description 
 :-- | :-- | :-- 
 Tick | String | <ul><li>{tick}_{guid}</li><li>tick - [(31.12.9999 23:59:59.9999999) - current time] in 100-nanosecond ticks</li><li>guid - GUID</li></ul> 
-EventId | String | Id for relation with HttpMessage(GUID). 
+EventId | String | `Obsolete`. Id for relation with HttpMessage(GUID). 
 UserId | String | User Id (GUID).
 ProductName | String | Product name. 
 IdentityProvider | String | Identity provider. 
