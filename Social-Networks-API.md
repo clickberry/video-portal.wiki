@@ -6,7 +6,7 @@ Gets a list of social networks.
 ### Request
 HTTP | Value
 :-- | :--
-Method | POST
+Method | GET
 URL | /api/accounts/networks
 
 ### Response
