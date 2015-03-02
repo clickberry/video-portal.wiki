@@ -127,7 +127,7 @@ If video bitrate less or equal **MinVideoBitrate** then video file is not suppor
 
 For different video frame size and values of bitrate, the input value of bitrate adjust with specific values.
 
-_________**Constraint**________________________________________**Value**________________
+_________**Constraint**________________________________**Value**________________
 
 | Size         | Bitrate(kBit/sec) | Input value more Bitrate(kBit/sec) | Input value less or equal Bitrate |
 |--------------|-------------------|------------------------------------|-----------------------------------|
@@ -208,7 +208,7 @@ For different video frame size and values of bitrate, the input value of the adu
 
 #### Video frame size more or equal 1280*720
 **Video frame size more or equal 1280*720**
-____________**Constraint**__________________________________________**Value**________________
+____________**Constraint**__________________________________**Value**________________
 
 | Audio channel | Audio Bitrate(kBit/sec) | Input value more Bitrate(kBit/sec) | Input value less or equal Bitrate |
 |---------------|-------------------------|------------------------------------|-----------------------------------|
@@ -217,7 +217,7 @@ ____________**Constraint**__________________________________________**Value**___
 | 6             | 512                     | 512                                | Input value                       |
 
 **Video frame size less 1280*720**
-____________**Constraint**_________________________________________**Value**________________
+____________**Constraint**_________________________________**Value**________________
 
 | Audio channel | Audio Bitrate(kBit/sec) | Input value more Bitrate(kBit/sec) | Input value less or equal Bitrate |
 |---------------|-------------------------|------------------------------------|-----------------------------------|
