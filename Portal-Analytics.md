@@ -53,6 +53,43 @@ UserName | String | User name.
 Email | String | Email address. 
 DateTime | DateTime | Date time of created record. 
 
+## Project Uploading
+Add the record when project successfully created through `/api/projects`.
+
+Name | Type | Description 
+:-- | :-- | :-- 
+Tick | String | <ul><li>{tick}_{guid}</li><li>tick - [(31.12.9999 23:59:59.9999999) - current time] in 100-nanosecond ticks</li><li>guid - GUID</li></ul> 
+EventId | String | `Obsolete`. Id for relation with HttpMessage(GUID). 
+UserId | String | User Id (GUID). 
+ProjectId | String | Project Id (GUID). 
+ProductName | String | Product name. 
+DateTime | DateTime | Date time of created record. 
+IdentityProvider | String | Identity provider. 
+ProductVersion | String | Client version. 
+ProjectType | Int | Project type. 
+TagType | Int | Project subtype. 
+ProjectName | String | Project name. 
+
+## Project Deletion
+Add the record when project successfully deleted through `/api/projects/{id}`
+
+Name | Type | Description 
+:-- | :-- | :-- 
+Tick | String | <ul><li>{tick}_{guid}</li><li>tick - [(31.12.9999 23:59:59.9999999) - current time] in 100-nanosecond ticks</li><li>guid - GUID</li></ul> 
+EventId | String | `Obsolete`. Id for relation with HttpMessage(GUID). 
+UserId | String | User Id (GUID). 
+ProjectId | String | Project Id (GUID). 
+ProductName | String | Product name. 
+DateTime | DateTime | Date time of created record.
+
+## Project State
+Add the record when add project through `/api/projects` or upload video through `/api/projects/{id}/video/file` or upload avsx through `/api/projects/{id}/avsx` or upoload screenshot through `/api/projects/{id}/screenshot`.
+
+Name | Type | Description 
+:-- | :-- | :-- 
+ProjectId | String | Project Id (GUID). 
+Type | String | Type of action (project, video, avsx, screenshot). 
+Producer | String | Only for project action. 
 
 
 # Portal Reporting
