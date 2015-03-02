@@ -9,7 +9,7 @@ HTTP | Value | Description
 Method | POST | 
 URL | /api/tasks | 
 Accept | <ul><li>task/video</li><li>task/screenshot</li></ul> | Accepted task types
-User-Agent | FFmpeg/1.0.0 (Windows NT 6.1; WOW64) | Backend identifier
+User-Agent | E.g., FFmpeg/1.0.0 (Windows NT 6.1; WOW64) | Backend identifier
 
 ### Response
 HTTP | Value | Description
