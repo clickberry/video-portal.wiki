@@ -76,7 +76,7 @@ SyncInterval | Int | Defines daemon synchronization interval in milliseconds. | 
 Current section describes navigation process by link.
 
 ## Sequence Diagram
-![](../blob/master/wiki/images/link-tracker/sequence-diagram.png?raw=true)
+![](../blob/master/wiki/images/link-tracker/billing-sequence.png?raw=true)
 
 ## Algorithm
 * If link belongs to **Free** plan, user is redirected to Clickberry Portal video page.
