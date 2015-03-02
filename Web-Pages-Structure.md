@@ -24,3 +24,30 @@ All Videos | Yes | Administrator | <ul><li>List of videos</li></ul> | <ul><li>Wa
 All Users | Yes | Administrator | <ul><li>List of users</li></ul> | <ul><li>Find user by name</li><li>Delete user</li><li>Change user password</li><li>Watch user videos</li></ul> | /admin/users 
 User Videos | Yes | Administrator | <ul><li>List of user videos</li></ul> | <ul><li>Watch video</li><li>Delete video</li><li>Find video by name</li></ul> | /admin/uservideos?id={user_id}
 
+# Service Pages
+
+## Cookie-based Authentication
+Client applications can provide authentication on the Portal pages by using next request:
+```
+GET /account/authorize/?returnUrl={returnUrl}&data={data}
+```
+
+where:
+* `returnUrl` - contains relative URI of the Portal page;
+* `data` - contains *cbat* Header's cookie value.
+
+## Custom Open Graph Tags
+Portal Video pages contain Open Graph Tags that provide metadata for project. Below enumerated default Open Graph tags:
+* `og:title` - value is equal to project name
+* `og:description` - value is equal to project description
+* `og:image` - link to the project's video screenshot.
+
+Values of Open Graph tags can be overridden by using next request:
+```
+GET /video/{id}/?title={title}&description={description}&image={image}
+```
+
+where:
+* `title` - is a new value of og:title metatag;
+* `description` - is a new value of og:description metatag;
+* `image` - is a new value of og:image metatag.
