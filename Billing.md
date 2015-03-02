@@ -3,11 +3,11 @@ Billing subsystem allow client to use JW Player on their sites and receive payme
 
 # Terms and Definitions
 
-*JW Player Plugin*
+**JW Player Plugin**
 
 Plugin for [JW Player](http://www.jwplayer.com/) which includes [Clickberry Extension SDK](ClickBerry Extension JW Player Plugin).
 
-*Client *
+**Client**
 
 Site owner which want to use JW Player with JW Player Plugin.
 
