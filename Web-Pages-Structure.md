@@ -89,3 +89,22 @@ function startIThrown(){
 ```
 
 ## Extension Pages
+Portal contains next pages for a ClickBerry Browser Extension:
+
+URI | Method | Description 
+:-- | :-- | :-- 
+/extension | GET | Landing page, initializes extension.
+/extension/login | POST | ACS login page, resends wresult via intercom.js library. 
+/extension/permissions | GET | Page for Facebook extended permission request. 
+/extension/youtube | GET | Landing page for Youtube extension.
+/extension/dailymotion | GET | Landing page for Dailymotion extension.
+/extension/jwplayer | GET | Landing page for JW Player extension.
+
+Extension ACS Realm should be defined as follows:
+```
+{PORTAL_URI}/extension/login
+```
+
+**NOTE**: return URI same as ACS Realm.
+
+# Administrator Pages
