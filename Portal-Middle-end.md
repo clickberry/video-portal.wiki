@@ -31,9 +31,3 @@ API | Address | Description
 [Video Task API](Video Task API) | /api/tasks/{id}/video | Provides video task data retrieving. 
 [Screenshot Task API](Screenshot Task API) | /api/tasks/{id}/screenshot | Provides screenshot task data retrieving.
 
-## Portal Middle-end SignalR Hubs
-
-API | Address | Description
-:--- | :--- | :--- 
-[Heartbeat API](Heartbeat API) | /signalr/ | Provides a back-end lifecycle management.
-
