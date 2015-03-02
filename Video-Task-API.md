@@ -48,3 +48,20 @@ Param | Type | Example | Description
 :--- | :--- | :--- | :---
 State | String | <ul><li>Processing</li><li>Hanging</li></ul> | State 
 Progress | String | 42 | Progress value 
+
+# Delete
+Removes a selected task by worker. This web method requires authentication.
+
+### Request
+HTTP | Value
+:-- | :-- 
+Method | DELETE 
+URL | /api/tasks/{id}/video
+
+**Body**
+
+Param | Type | Example | Description
+:--- | :--- | :--- | :---
+Result | String | <ul><li>Completed</li><li>Failed</li><li>Cancelled</li></ul> | Result 
+Message | String | <% FFmpeg Message %> | Description 
+FileHash | String | bda1dad4eca34139b9ced45f64a8b5c4 | Destination file hash
