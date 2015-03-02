@@ -25,7 +25,7 @@ HTTP | Value
 :-- | :--
 Method | DELETE
 URL | /api/accounts/ipsession
-Cookie | cbat
+Cookie | [cbat](Authentication#cookies)
 
 ### Response
 HTTP | Value
