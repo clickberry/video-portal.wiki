@@ -55,8 +55,7 @@ Front-end specific settings.
 | NotificationHubName | String | Gets or sets the name of the Notification Hub name. | tagger |
 | ShowReshareButtons | Boolean | Defines whether reshare buttons should be placed on the video page | true / false |
 | PortalUIPackageUri | String | Defines uri to Zip package containing static resources to deploy into Portal front-end | https://server/packages/UIPortal.zip |
-| FacebookRegistrationMessage | JSON | Defines Facebook registration message | 
-```{
+| FacebookRegistrationMessage | JSON | Defines Facebook registration message | ```{
 "caption": "",
 "message": "Just joined Clickberry",
 "name": "Hey, I just started using \"VideoSnaps for YouTube\"",
