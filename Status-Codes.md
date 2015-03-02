@@ -10,5 +10,6 @@ Id | Description
 403 | Forbidden
 404 | Not Found
 409 | Conflict
+410 | Gone (no longer available)
 429 | Too Many Requests
 502 | Bad Gateway
