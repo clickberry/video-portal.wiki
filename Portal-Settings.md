@@ -67,3 +67,26 @@ Front-end specific settings.
 | ContentBannerRight | HTML | Defines an HTML markup for banners to display to the right of the content pages (Editor's pick, Trends). | `<iframe id='a670f22a' name='a670f22a' src='//ad.clickberry.tv/www/delivery/afr.php?zoneid=9&amp;cb=INSERT_RANDOM_NUMBER_HERE' frameborder='0' scrolling='no' width='160' height='600'><a href='//ad.clickberry.tv/www/delivery/ck.php?n=ac3c7e0c&amp;cb=INSERT_RANDOM_NUMBER_HERE' target='_blank'><img src='//ad.clickberry.tv/www/delivery/avw.php?zoneid=9&amp;cb=INSERT_RANDOM_NUMBER_HERE&amp;n=ac3c7e0c' border='0' alt='' /></a></iframe>` | 
 | DefaultAvatarUri | URI | Defines an URI for default avatar image. | http://az493481.vo.msecnd.net/clickberry-avatar.png | 
 | DownloadLinks | JSON | Defines a list of download URLs. | `{ "cicPc": "https://clickcdn.blob.core.windows.net/download/cic-pc.exe",  "addonChrome":"https://chrome.google.com/webstore/detail/videosnaps-by-clickberry/bappajfeffnkaofoilgobofmgalfmibc", "addonFirefox":"https://addons.mozilla.org/en-US/firefox/addon/clickberry" }` | 
+
+# Middle-end
+Middle-end specific settings.
+
+| Key | Values | Description | Example |
+|:---|:---|:---|:---|
+| BackendName | Azure Storage Connection String | Defines address of the role persistence | Backend |
+| BackendKey | Long values | Defines default maximum user storage space in bytes |   |
+| BackendCookie | Azure Storage Connection String | Defines address of the role diagnostics | cbat |
+| MongoAutomigrationEnabled | Boolean | Defines whether mongodb migrations will be automatically executed. | true |
+
+# Back-end
+Back-end specific settings.
+
+| Key | Values | Description | Example |
+|:---|:---|:---|:---|
+| AuthenticationCookieName | String | Defines auth cookie name | cbat |
+| AuthenticationCookieValue | String | Defines auth cookie value |   |
+| BaseUrl | URI | Defines middle-end URL address | https://qa.clickberry.tv:8080 |
+| Period | Integer | Watch dog period in ms. |   |
+| FfmpegVersion | Version | Back-end version | 1.0.0 |
+| TaskTypes | String | Accepted task types | task/video, task/screenshot |
+| BackendId | String | Defines back-end user id | 00000000-0000-0000-0000-000000000003 |
