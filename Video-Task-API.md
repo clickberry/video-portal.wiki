@@ -35,3 +35,16 @@ ContentType | video/mp4 | File content type
 
 # PUT
 Updates a specified video task state by worker. This web method requires authentication.
+
+### Request
+HTTP | Value
+:-- | :-- 
+Method | PUT 
+URL | /api/tasks/{id}/video
+
+**Body**
+
+Param | Type | Example | Description
+:--- | :--- | :--- | :---
+State | String | <ul><li>Processing</li><li>Hanging</li></ul> | State 
+Progress | String | 42 | Progress value 
