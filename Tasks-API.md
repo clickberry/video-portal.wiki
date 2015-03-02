@@ -17,4 +17,4 @@ HTTP | Value | Description
 [Status Code](Status-Codes) | <ul><li>201</li><li>204</li></ul> | 
 Content-Type | <ul><li>task/video</li><li>task/screenshot</li></ul> | Task type 
 Location | http://{middle-end}/api/tasks/{id}/video | Task data uri 
-TaskId | 213123213345345345 | Task identifier 
+TaskId | E.g., 213123213345345345 | Task identifier 
