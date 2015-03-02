@@ -7,7 +7,7 @@ REST API is a conceptual part of Portal. General case of Portal REST API is a bu
 API | Address | Description | Ver. | Apps
 :-- | :-- | :-- | :-- | :-- 
 [Session](Session API) | /api/accounts/<br/>session | Provides account e-mail/password authentication. | 2.0.0 | <ul><li>CIC</li></ul> 
-IP Session | /api/accounts/<br/>ipsession | Provides account Windows Azure ACS authentication. | 2.0.0 | <ul><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul>
+[IP Session](IP Session API) | /api/accounts/<br/>ipsession | Provides account Windows Azure ACS authentication. | 2.0.0 | <ul><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul>
 User Profile | /api/accounts/profile | Provides account profile management. | 2.0.0 | <ul><li>User SPA</li><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul>
 Account Emails | /api/accounts/emails | Provides account e-mail addresses management. | 2.0.20 | <ul><li>User SPA</li><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul>
 Account Recovery | /api/accounts/emails | Provides account password recovery functionality. | 3.2.3 | <ul><li>User SPA</li></ul>
