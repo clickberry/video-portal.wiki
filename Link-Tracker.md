@@ -4,6 +4,7 @@ Link Tracker service provides URL Shortener for links on portal projects and tra
 It also includes Billing statistics aggregation background service which changes clients balance according to tariff.
 
 * [Billing Synchronization](#billing-synchronization)
+* [Link Tracker Api](#link-tracker-api)
 
 # Billing Synchronization
 Every minute (`SyncInterval` setting in [Link Tracker Settings](#link-tracker-settings)) billing synchronization service (LinkTracker.BillingSync worker role of the LinkTracker cloud service) updates client's company balance according to company subscriptions data.
@@ -30,3 +31,17 @@ where price(N) is a price (in USD cents) for 1 click for those clicks which are 
 * Retrieves number of clicks since last sync date and calculates client's company charges according to progressive click rates defined in `clickRatesOptions`. For each synchronization for one subscription can be created several charges for differrent ranges in `clickRatesOptions` setting.
 * Not earlier than each `cyclePeriodMs` (e.g. each 30 days) subscription state is reseted to initial value: clicks counter reseted and `HasTrialClicks` flag is setted to *True* to enable trial clicks for new billing cycle independent of balance value (currently used for **Basic** plan).
 * If number of trial clicks (clicks with $0.0 price) exceeded a count in `clickRatesOptions` setting, `HasTrialClicks` flag setted to *False* to disable redirects to client's site if client's balance is <= 0 (currently used for **Basic** plan).
+
+# Link Tracker Api
+The following document describes the Link Tracker REST API.
+
+API | Address | Description | Ver. | Apps
+:--- | :--- | :--- | :--- | :--- 
+URL Shortener | / | Provides functionality for creating short URL aliases for videos in client subscription and track user redirects. | 3.2.0 | <ul></li>Extensions</li></ul> 
+
+## Content Negotiation
+Response format can be changed via Accept HTTP header as follows:
+```
+Accept: application/json
+Accept: application/xml
+```
