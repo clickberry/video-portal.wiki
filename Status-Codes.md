@@ -11,5 +11,6 @@ Id | Description
 404 | Not Found
 409 | Conflict
 410 | Gone (no longer available)
+413 | Request Entity Too Large
 429 | Too Many Requests
 502 | Bad Gateway
