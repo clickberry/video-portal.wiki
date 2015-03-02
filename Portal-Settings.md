@@ -55,5 +55,5 @@ Front-end specific settings.
 | NotificationHubName | String | Gets or sets the name of the Notification Hub name. | tagger |
 | ShowReshareButtons | Boolean | Defines whether reshare buttons should be placed on the video page | true / false |
 | PortalUIPackageUri | String | Defines uri to Zip package containing static resources to deploy into Portal front-end | https://server/packages/UIPortal.zip |
-| FacebookRegistrationMessage | JSON | Defines Facebook registration message | `"caption": "", "message": "Just joined Clickberry", "name": "Hey, I just started using \"VideoSnaps for YouTube\"", "description": "", "picture": "https://az411958.vo.msecnd.net/addon/std/v2.3.3/img/398x209.png", "link": "http://clickberry.com/"` |
+| FacebookRegistrationMessage | JSON | Defines Facebook registration message | `{"caption": "", "message": "Just joined Clickberry", "name": "Hey, I just started using \"VideoSnaps for YouTube\"", "description": "", "picture": "https://az411958.vo.msecnd.net/addon/std/v2.3.3/img/398x209.png", "link": "http://clickberry.com/"}` |
 | StripeApiKey | String | Defines Stripe api key. | xxx |
