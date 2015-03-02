@@ -127,7 +127,7 @@ If video bitrate less or equal **MinVideoBitrate** then video file is not suppor
 
 For different video frame size and values of bitrate, the input value of bitrate adjust with specific values.
 
-________**Constraint**____________________________________________**Value**_______________________________
+________**Constraint**____________________________________________**Value**_____________________
 
 | Size         | Bitrate(kBit/sec) | Input value more Bitrate(kBit/sec) | Input value less or equal Bitrate |
 |--------------|-------------------|------------------------------------|-----------------------------------|
@@ -208,7 +208,7 @@ For different video frame size and values of bitrate, the input value of the adu
 
 #### Video frame size more or equal 1280*720
 **Video frame size more or equal 1280*720**
-___________**Constraint**__________________________________________________**Value**______________________________________
+___________**Constraint**________________________________________________**Value**______________________
 
 | Audio channel | Audio Bitrate(kBit/sec) | Input value more Bitrate(kBit/sec) | Input value less or equal Bitrate |
 |---------------|-------------------------|------------------------------------|-----------------------------------|
@@ -217,7 +217,7 @@ ___________**Constraint**__________________________________________________**Val
 | 6             | 512                     | 512                                | Input value                       |
 
 **Video frame size less 1280*720**
-___________**Constraint**__________________________________________________**Value**______________________________________
+___________**Constraint**________________________________________________**Value**_______________________
 
 | Audio channel | Audio Bitrate(kBit/sec) | Input value more Bitrate(kBit/sec) | Input value less or equal Bitrate |
 |---------------|-------------------------|------------------------------------|-----------------------------------|
@@ -227,3 +227,32 @@ ___________**Constraint**__________________________________________________**Val
 
 #### Audio Codec
 If exist audio stream and value is not exist  then video file is not supported. Depending on the format in which video will be encoded is set audio codec.
+
+|  Media Container |  Video Codec |
+|------------------|--------------|
+| Mp4              | Aac          |
+| Webm             | Vorbis       |
+
+### Screenshot
+#### Width
+If value out of bounds then video file is not supported.
+
+| Constraint | Value |
+|------------|-------|
+| MaxWidth   | 32766 |
+| MinWidth   | 2     |
+
+#### Height
+If value out of bounds then video file is not supported.
+
+|  Constraint |  Value |
+|-------------|--------|
+| MaxHeight   | 32766  |
+| MinHeight   | 2      |
+
+#### Time Offset
+Set time offset related of video duration for generate screenshot.
+
+|  Constraint       |  Value |
+|-------------------|--------|
+| RelatedTimeOffset | 0.3    |
