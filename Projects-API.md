@@ -34,7 +34,7 @@ HTTP | Value
 [Status Code](Status-Codes) | <ul><li>200</li><li>400</li><li>401</li><li>403</li><li>404</li></ul>
 Body | [Project](Project DTO)
 
-GET-LIST
+# GET-LIST
 Returns user's projects.
 
 ### Request
