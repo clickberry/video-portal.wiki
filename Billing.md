@@ -1,6 +1,10 @@
 # Overview
 Billing subsystem allow client to use JW Player on their sites and receive payments according to tariff.
 
+* [Terms and Definitions](#terms-and-definitions)
+* [Subscription Types](#subscription-types)
+* [Payments](#payments)
+
 # Terms and Definitions
 
 ### JW Player Plugin
