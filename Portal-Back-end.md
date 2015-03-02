@@ -36,3 +36,20 @@ Downloads video file for encode from the blob.
 ## Encode
 Encodes video file or create screenshot by ffmpeg with received parameters. Sends to the Middle-end value of the progress encode in percent.
 HTTP method: **PUT**  (received url)
+
+| Parameter | Type   | Description    | Example |
+|-----------|--------|----------------|---------|
+| Progress  | String | Progress value | 53      |
+
+## Upload
+Uploads encoded video file to the blob.
+
+## Finish
+Sends HttpRequest to the Middle-end for inform that processing task is finished.
+HTTP method: **DELETE** (received url)
+
+| Parameter | Type   | Description            | Example                            |
+|-----------|--------|------------------------|------------------------------------|
+| Result    | String | Result                 | Completed/Failed/Cancelled/Hanging |
+| Message   | String | Error Message.         | <% Error Message %>                |
+| FileHash  | String | Destination file hash. | bda1dad4eca34139b9aed45f64a8b5c4   |
