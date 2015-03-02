@@ -19,3 +19,21 @@ Code | State | Description
 6 | Cancelled | Task processing was cancelled by administrator. 
 7 | Corrupted | Task has failed twice. 
 8 | Deleted | Video of processing task has been deleted. 
+
+# Scheduler API
+REST API is a conceptual part of ASP.NET Portal. General case of Portal Web API is a back-ends workflow management and coordination.
+
+## Portal Middle-end REST API
+
+API | Address | Description 
+:--- | :--- | :--- 
+[Tasks API](Tasks API) | /api/tasks | Provides back-end tasks management.
+[Video Task API](Video Task API) | /api/tasks/{id}/video | Provides video task data retrieving. 
+[Screenshot Task API](Screenshot Task API) | /api/tasks/{id}/screenshot | Provides screenshot task data retrieving.
+
+## Portal Middle-end SignalR Hubs
+
+API | Address | Description
+:--- | :--- | :--- 
+[Heartbeat API](Heartbeat API) | /signalr/ | Provides a back-end lifecycle management.
+
