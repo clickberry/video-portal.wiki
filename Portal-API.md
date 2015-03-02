@@ -9,7 +9,7 @@ API | Address | Description | Ver. | Apps
 [Session](Session API) | /api/accounts/<br/>session | Provides account e-mail/password authentication. | 2.0.0 | <ul><li>CIC</li></ul> 
 [IP Session](IP Session API) | /api/accounts/<br/>ipsession | Provides account Windows Azure ACS authentication. | 2.0.0 | <ul><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul>
 [User Profile](User Profile API) | /api/accounts/profile | Provides account profile management. | 2.0.0 | <ul><li>User SPA</li><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul>
-Account Emails | /api/accounts/emails | Provides account e-mail addresses management. | 2.0.20 | <ul><li>User SPA</li><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul>
+[Account Emails](Account Emails API) | /api/accounts/emails | Provides account e-mail addresses management. | 2.0.20 | <ul><li>User SPA</li><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul>
 Account Recovery | /api/accounts/emails | Provides account password recovery functionality. | 3.2.3 | <ul><li>User SPA</li></ul>
 Social Networks | /api/accounts/<br/>networks | Provides a list of available social networks. | 3.2.25 | <ul><li>User SPA</li><li>Client SPA</li></ul> 
 Profile Memberships | /api/accounts/profile/ memberships | Provides user memberships management. | 3.4.3 | <ul><li>User SPA</li></ul> 
