@@ -1,7 +1,7 @@
 Provides account e-mail addresses management.
 
 # POST
-`Obsolete` Sets a e-mail address to the current account.
+Sets a e-mail address to the current account.
 
 ### Request
 HTTP | Value
@@ -34,3 +34,34 @@ HTTP | Value
 [Status Code](Status-Codes) | <ul><li>200</li></ul>
 Body | List of [Account Email](Account Email DTO)
 
+# PUT
+Changes the password for the current account e-mails.
+
+### Request
+HTTP | Value
+:-- | :--
+Method | PUT
+URL | /api/accounts/emails
+Content-Type | application/x-www-form-urlencoded
+Cookie | [cbat](Authentication#cookies)
+Body | [Account Password](Account Password DTO)
+
+### Response
+HTTP | Value
+:-- | :--
+[Status Code](Status-Codes) | <ul><li>200</li><li>400</li></ul>
+
+# DELETE
+`Obsolete` Removes e-mail address from the account.
+
+### Request
+HTTP | Value
+:-- | :--
+Method | PUT
+URL | /api/accounts/emails
+Cookie | [cbat](Authentication#cookies)
+
+### Response
+HTTP | Value
+:-- | :--
+[Status Code](Status-Codes) | <ul><li>400</li></ul>
