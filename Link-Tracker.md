@@ -37,7 +37,7 @@ The following document describes the Link Tracker REST API.
 
 API | Address | Description | Ver. | Apps
 :--- | :--- | :--- | :--- | :--- 
-URL Shortener | / | Provides functionality for creating short URL aliases for videos in client subscription and track user redirects. | 3.2.0 | <ul></li>Extensions</li></ul> 
+URL Shortener | / | Provides functionality for creating short URL aliases for videos in client subscription and track user redirects. | 3.2.0 | <ul><li>Extensions</li></ul> 
 
 ## Content Negotiation
 Response format can be changed via Accept HTTP header as follows:
