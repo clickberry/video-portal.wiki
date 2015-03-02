@@ -10,7 +10,7 @@ Every minute (`SyncInterval` setting in [Link Tracker Settings](#link-tracker-se
 
 ## Billing Synchronization Settings
 `SubscriptionPlans` setting in [Link Tracker Settings](#link-tracker-settings) is responsible for billing plans configuration:
-* It is a JSON object of the following structure: `{ **type**: options, ... }`, where **type** is an integer representation of [subscription types](Subscription Type Enum).
+* It is a JSON object of the following structure: `{ type: options, ... }`, where **type** is an integer representation of [subscription types](Subscription Type Enum).
 * `options` is a JSON object of the following structure: `{ syncPeriodMs: Int64, cyclePeriodMs: Int64, clickRates: clickRatesOptions }`
 * `clickRatesOptions` is a JSON object of the following structure: `{ count1: price1, count2: price2, count3: price3, ... }`, where price(N) is a price (in USD cents) for 1 click for those clicks which are in the range from price(N) to price(N+1). For example: `{ 0: 0, 10000: 0.1 }` means $0.0 for first 10000 clicks, and $0.001 for 10001st click and all next clicks.
 * `syncPeriodMS` - period in ms to sync balance for subscription type.
