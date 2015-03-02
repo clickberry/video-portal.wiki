@@ -2,3 +2,24 @@
 Link Tracker service provides URL Shortener for links on portal projects and tracking service for collecting navigation statistics.
 
 It also includes Billing statistics aggregation background service which changes clients balance according to tariff.
+
+* [Billing Synchronization](#billing-synchronization)
+
+# Billing Synchronization
+Every minute (`SyncInterval` setting in [Link Tracker Settings](#link-tracker-settings)) billing synchronization service (LinkTracker.BillingSync worker role of the LinkTracker cloud service) updates client's company balance according to company subscriptions data.
+
+## Billing Synchronization Settings
+`SubscriptionPlans` setting in [Link Tracker Settings](#link-tracker-settings) is responsible for billing plans configuration:
+* It is a JSON object of the following structure: `{ **type**: options, ... }`, where **type** is an integer representation of [subscription types](Subscription Type Enum).
+* `options` is a JSON object of the following structure: `{ syncPeriodMs: Int64, cyclePeriodMs: Int64, clickRates: clickRatesOptions }`
+* `clickRatesOptions` is a JSON object of the following structure: `{ count1: price1, count2: price2, count3: price3, ... }`, where price(N) is a price (in USD cents) for 1 click for those clicks which are in the range from price(N) to price(N+1). For example: `{ 0: 0, 10000: 0.1 }` means $0.0 for first 10000 clicks, and $0.001 for 10001st click and all next clicks.
+* `syncPeriodMS` - period in ms to sync balance for subscription type.
+* `cyclePeriodMs` - period in ms to reset clicks counter for click rates calculation (e.g., new free clicks each 30 days).
+
+## Algorithm
+* Not earlier than each `SyncInterval` milliseconds *LinkTracker.BillingSync* worker role of the *LinkTracker* cloud service gets all client companies and tries to make a synchronization for each company subscription.
+* If subsciption is of type **Free**, it is skipped.
+* If subscription's last sync date is less than `syncPeriodMs` setting, it is skipped.
+* Retrieves number of clicks since last sync date and calculates client's company charges according to progressive click rates defined in `clickRatesOptions`. For each synchronization for one subscription can be created several charges for differrent ranges in `clickRatesOptions` setting.
+* Not earlier than each `cyclePeriodMs` (e.g. each 30 days) subscription state is reseted to initial value: clicks counter reseted and `HasTrialClicks` flag is setted to *True* to enable trial clicks for new billing cycle independent of balance value (currently used for **Basic** plan).
+* If number of trial clicks (clicks with $0.0 price) exceeded a count in `clickRatesOptions` setting, `HasTrialClicks` flag setted to *False* to disable redirects to client's site if client's balance is <= 0 (currently used for **Basic** plan).
