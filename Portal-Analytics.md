@@ -9,6 +9,9 @@ References:
 * [Google Data APIs (GData)](http://code.google.com/p/google-gdata/)
 
 # Portal Statistics
+This is the standard statistics output form for ASP.NET Portal Statistics web page.
 
+## Watching
+Add the record when user `/video/{id}`, `/embed/{id}` or `/api/watch/{id}` successful execute.
 
 # Portal Reporting
