@@ -4,12 +4,15 @@ Portal Web Services requires authentication. This forces client to provide Porta
 Receives a specified video task data by worker. This web method requires authentication.
 
 ### Request
-HTTP | Example Value | Description
+HTTP | Value | Description
 :-- | :-- | :--
 Method | GET | 
 URL | /api/tasks/{id}/video
-Content-Type | task/video | Task type
-SourceUri | http://blob.cloudapp.net/file.mp4 | Original video uri. 
-MediaContainer | mp4 | Media container
+Content-Type | <ul><li>task/video</li><li>task/screenshot</li></ul> | Task type
+SourceUri | E.g., http://blob.cloudapp.net/file.mp4 | Original video uri. 
+MediaContainer | E.g., mp4 | Media container
+VideoCodec | E.g., avc | Video codec
+AudioCodec | E.g., mp3 | Audio codec 
+VideoBitrate | E.g., 3000 | Video bitrate, kbps
 
 
