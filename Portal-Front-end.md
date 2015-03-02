@@ -13,4 +13,3 @@ This is Portal front-end documentation section.
 * [Portal UI Package](Portal UI Package)
 * [Text Search](Text Search)
 * [Web Pages Structure](Web Pages Structure)
-* [Web Page Views & Actions](Web Page Views & Actions)
