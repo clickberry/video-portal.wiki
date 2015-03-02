@@ -2,7 +2,7 @@
 This is Portal Analytic documentation section.
 
 * [Portal Statistics](#portal-statistics)
-* [Portal Reporting](portal-reporting)
+* [Portal Reporting](#portal-reporting)
 
 References:
 * [Web analytics](http://en.wikipedia.org/wiki/Web_analytics)
