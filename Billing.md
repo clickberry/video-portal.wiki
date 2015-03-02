@@ -4,6 +4,7 @@ Billing subsystem allow client to use JW Player on their sites and receive payme
 * [Terms and Definitions](#terms-and-definitions)
 * [Subscription Types](#subscription-types)
 * [Payments](#payments)
+* [Billing Events](#billing-events)
 
 # Terms and Definitions
 
@@ -81,3 +82,50 @@ Client can increase account balance via payment transactions processed by paymen
 For each Portal client in Stripe created own account to be able to view payment history and transaction results.
 
 After completion of payment transaction Stripe uses web hooks to notify Portal about transaction result.
+
+# Billing Events
+
+| Id | Type |
+|----|----------------------------------|
+| 0 | Undefined |
+| 1 | AccountUpdated |
+| 2 | AccountApplicationDeauthorized |
+| 3 | BalanceAvailable |
+| 4 | ChargeSucceeded |
+| 5 | ChargeFailed |
+| 6 | ChargeRefunded |
+| 7 | ChargeCaptured |
+| 8 | ChargeUpdated |
+| 9 | ChargeDisputeCreated |
+| 10 | ChargeDisputeUpdated |
+| 11 | ChargeDisputeClosed |
+| 12 | CustomerCreated |
+| 13 | CustomerUpdated |
+| 14 | CustomerDeleted |
+| 15 | CustomerCardCreated |
+| 16 | CustomerCardUpdated |
+| 17 | CustomerCardDeleted |
+| 18 | CustomerSubscriptionCreated |
+| 19 | CustomerSubscriptionUpdated |
+| 20 | CustomerSubscriptionDeleted |
+| 21 | CustomerSubscriptionTrialWillEnd |
+| 22 | CustomerDiscountCreated |
+| 23 | CustomerDiscountUpdated |
+| 24 | CustomerDiscountDeleted |
+| 25 | InvoiceCreated |
+| 26 | InvoiceUpdated |
+| 27 | InvoicePaymentSucceeded |
+| 28 | InvoicePaymentFailed |
+| 29 | InvoiceItemCreated |
+| 30 | InvoiceItemUpdated |
+| 31 | InvoiceItemDeleted |
+| 32 | PlanCreated |
+| 33 | PlanUpdated |
+| 34 | PlanDeleted |
+| 35 | CouponCreated |
+| 36 | CouponDeleted |
+| 37 | TransferCreated |
+| 38 | TransferUpdated |
+| 39 | TransferPaid |
+| 40 | TransferFailed |
+| 41 | Ping |
