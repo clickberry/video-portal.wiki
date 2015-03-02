@@ -10,10 +10,11 @@ Method | GET
 URL | /api/tasks/{id}/video
 
 ### Response
-HTTP | Value
-:-- | :--
+HTTP | Value | Description
+:-- | :-- | :--
 Content-Type | <ul><li>task/video</li><li>task/screenshot</li></ul> | Task type
 
+#### Data
 Value | Example | Description
 :-- | :-- | :--
 SourceUri | http://blob.cloudapp.net/file.mp4 | Original video uri. 
