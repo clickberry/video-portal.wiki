@@ -8,7 +8,7 @@ It also includes Billing statistics aggregation background service which changes
 # Billing Synchronization
 Every minute (`SyncInterval` setting in [Link Tracker Settings](#link-tracker-settings)) billing synchronization service (LinkTracker.BillingSync worker role of the LinkTracker cloud service) updates client's company balance according to company subscriptions data.
 
-## Billing Synchronization Settings
+## Settings
 `SubscriptionPlans` setting in [Link Tracker Settings](#link-tracker-settings) is responsible for billing plans configuration:
 * It is a JSON object of the following structure: `{ type: options, ... }`, where **type** is an integer representation of [subscription types](Subscription Type Enum).
 * `options` is a JSON object of the following structure: 
