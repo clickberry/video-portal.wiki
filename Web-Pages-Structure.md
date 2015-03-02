@@ -3,8 +3,6 @@ This document contains list of portal pages and available actions.
 
 * [Sitemap](#sitemap)
 * [Service Pages](#service-pages)
-* [Administrator Pages](#administrator-pages)
-* [Account Actions](#account-actions)
 
 # Sitemap
 Page | Auth | Role | Content | Actions | Address 
@@ -112,4 +110,3 @@ Extension ACS Realm should be defined as follows:
 
 **NOTE**: return URI same as ACS Realm.
 
-# Administrator Pages
