@@ -73,9 +73,9 @@ Middle-end specific settings.
 
 | Key | Values | Description | Example |
 |:---|:---|:---|:---|
-| BackendName | Azure Storage Connection String | Defines address of the role persistence | Backend |
-| BackendKey | Long values | Defines default maximum user storage space in bytes |   |
-| BackendCookie | Azure Storage Connection String | Defines address of the role diagnostics | cbat |
+| BackendName | [Azure Storage Connection String](http://msdn.microsoft.com/en-us/library/windowsazure/ee758697.aspx) | Defines address of the role persistence | Backend |
+| BackendKey | [Long values](http://msdn.microsoft.com/en-us/library/ctetwysk(v=vs.110).aspx) | Defines default maximum user storage space in bytes |   |
+| BackendCookie | [Azure Storage Connection String](http://msdn.microsoft.com/en-us/library/windowsazure/ee758697.aspx) | Defines address of the role diagnostics | cbat |
 | MongoAutomigrationEnabled | Boolean | Defines whether mongodb migrations will be automatically executed. | true |
 
 # Back-end
@@ -85,7 +85,7 @@ Back-end specific settings.
 |:---|:---|:---|:---|
 | AuthenticationCookieName | String | Defines auth cookie name | cbat |
 | AuthenticationCookieValue | String | Defines auth cookie value |   |
-| BaseUrl | URI | Defines middle-end URL address | https://qa.clickberry.tv:8080 |
+| BaseUrl | [URI](http://en.wikipedia.org/wiki/Uniform_resource_identifier) | Defines middle-end URL address | https://qa.clickberry.tv:8080 |
 | Period | Integer | Watch dog period in ms. |   |
 | FfmpegVersion | Version | Back-end version | 1.0.0 |
 | TaskTypes | String | Accepted task types | task/video, task/screenshot |
