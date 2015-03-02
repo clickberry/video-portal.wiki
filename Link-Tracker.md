@@ -56,3 +56,17 @@ Following User-Agent requests are ignored:
 * Twitterbot (Twritter)
 * Yahoo! Slurp (Yahoo, comes after link shared on Twitter)
 * http://help.yahoo.com/help/us/ysearch/slurp (Yahoo, comes after link shared on Twitter)
+
+# Link Tracker Settings
+Link Tracker service configuration settings.
+
+## Front-end
+There are currently no settings.
+
+## Middle-end
+
+Key | Value | Description | Example
+:--- | :--- | :--- | :--- 
+SubscriptionPlans | JSON | Configures billing plans in the billing synchronization service. | `{ 0: { syncPeriodMs: 0, cyclePeriodMs: 0, clickRates: { 0: 0 } }, 1: { syncPeriodMs: 60000, cyclePeriodMs: 2592000000, clickRates: { 0: 0, 10000: 0.1 } }, 2: { syncPeriodMs: 2592000000, cyclePeriodMs: 2592000000, clickRates: { 0: 0, 100000: 0.05, 1000000: 0.01 } }, 3: { syncPeriodMs: 2592000000, cyclePeriodMs: 2592000000, clickRates: { 0: 0, 100000: 0.05, 1000000: 0.01 } } }` <ul><li>`syncPeriodMs` - period in ms to sync balance for subscription type</li><li>`cyclePeriodMs` - period in ms to reset clicks counter for click rates calculation (e.g., new free clicks package each 30 days)</li><li>`clickRates` - price per click in USD cents</li></ul> 
+SyncInterval | Int | Defines daemon synchronization interval in milliseconds. | 60000
+
