@@ -14,4 +14,13 @@ Password Changed | No |  | <ul><li>Success message</li></ul> | <ul><li>Redirect 
 Invalid Code | No |  | <ul><li>Invalid code text</li></ul> |  | 
 Authentication via ACS | No |  | <ul><li>Redirect to the Welcome page</li></ul> |  | /account/iplogin 
 User Profile | Yes |  | <ul><li>Personal information</li><li>List of e-mails</li><li>Change password block</li><li>Storage utilization</li></ul> | <ul><li>Change personal information</li><li>Manage e-mails</li><li>Change password</li></ul> | /profile
+My Videos | Yes |  | <ul><li>List of videos</li><li>Filter block</li><li>Pagination</li></ul> | <ul><li>Filter videos by name</li><li>Order by name / date</li></ul> | /video 
+Public Video Page | No |  | <ul><li>Title & description</li><li>nteractive video</li></ul> | <ul><li>Share</li></ul> | /video/{id}
+Private Video Page | Yes |  | <ul><li>Title & description</li><li>Interactive video</li></ul> | <ul><li>Modify project data</li></ul> | /video/{id} 
+Embed Video | No |  | <ul><li>Interactive video</li></ul> |  | /embed/{id} 
+Statistics | Yes |  | <ul><li>Statistics summary</li><li>Charts</li><li>Tables</li><li>Filters</li></ul> | <ul><li>Filter data</li><li>Export data</li></ul> | /stats 
+License Agreement | No |  | <ul><li>Agreement</li></ul> |  | /agreement 
+All Videos | Yes | Administrator | <ul><li>List of videos</li></ul> | <ul><li>Watch video</li><li>Delete video</li><li>View user videos</li><li>Find video by name</li></ul> | /admin/videos 
+All Users | Yes | Administrator | <ul><li>List of users</li></ul> | <ul><li>Find user by name</li><li>Delete user</li><li>Change user password</li><li>Watch user videos</li></ul> | /admin/users 
+User Videos | Yes | Administrator | <ul><li>List of user videos</li></ul> | <ul><li>Watch video</li><li>Delete video</li><li>Find video by name</li></ul> | /admin/uservideos?id={user_id}
 
