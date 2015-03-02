@@ -158,7 +158,6 @@ StandaloneSuccessfulUploads | Long | Quantity of project uploadings started on S
 PlayerSuccessfulUploads | Long | Quantity of project uploadings started on Player Extension. 
 DailyMotionSuccessfulUploads | Long | Quantity of project uploadings started on Daily Motion Extension. 
 JwPlayerSuccessfulUpload | Long | Quantity of project uploadings started on JW Player Extension. 
-
 CicIPadDeletions | Long | Quantity of CIC iPad project deletions. 
 CicMacDeletions | Long | Quantity of CIC Mac project deletions. 
 CicPcDeletions | Long | Quantity of CIC Pc project deletions. 
