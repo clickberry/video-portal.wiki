@@ -37,7 +37,7 @@ N/A | Not applicable
 * [Follower DTO](Follower DTO)
 * [Identity Type Enum](Identity Type Enum)
 * [IP Login Data DTO](IP Login Data DTO)
-* [Link Validation Data](Link Validation Data)
+* [Link Validation Data](Link Validation Data DTO)
 * [Login Data DTO](Login Data DTO)
 * [Notification DTO](Notification DTO)
 * [Password Recovery Data DTO](Password Recovery Data DTO)
