@@ -45,6 +45,7 @@ HTTP | Value
 Method | GET
 URL | /api/projects/{id}/video
 Cookie | [cbat](Authentication#cookies)
+
 ### Response
 HTTP | Value
 :-- | :--
@@ -52,3 +53,16 @@ HTTP | Value
 Body | [Project Video](Project Video DTO)
 
 # DELETE
+Removes a project video from the Online Storage.
+
+### Request
+HTTP | Value
+:-- | :--
+Method | DELETE
+URL | /api/projects/{id}/video
+Cookie | [cbat](Authentication#cookies)
+
+### Response
+HTTP | Value
+:-- | :--
+[Status Code](Status-Codes) | <ul><li>200</li><li>401</li><li>403</li><li>404</li></ul> 
