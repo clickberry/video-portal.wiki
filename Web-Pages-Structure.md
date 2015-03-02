@@ -51,3 +51,41 @@ where:
 * `title` - is a new value of og:title metatag;
 * `description` - is a new value of og:description metatag;
 * `image` - is a new value of og:image metatag.
+
+## Shared Video Page
+For vk and facebook bots generated special page with og tags only. This page only for clients whose UserAgent contains "vk.com/dev/Share" or "facebookexternalhit" for vk and facebook bots respectively.
+
+## Tagger Special Video Page
+If video page has been requested by browser with IPhone user agent, then video page should launch tagger application with video identifier or redirect user to the App Store.
+
+Affected pages:
+* /video/{id}
+* /embed/{id}
+
+Tagger launch protocol: 
+```
+tagger://video/{id}?offset={offset}
+```
+
+where:
+* `{id}` - mandatory, video identifier on the Portal;
+* `{offset}` - optional, offset in seconds from the video start.
+
+Tagger App Store page URL:
+```
+http://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=293049283&mt=8&uo=6
+```
+
+Sample JavaScript code:
+```
+function startIThrown(){
+  document.location = 'tagger://video/asdfjdsdfl';
+  setTimeout(function(){
+    if(confirm('You do not seem to have iThrown installed, do you want to go download it now?')){
+      document.location = 'http://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=293049283&mt=8&uo=6';
+    }
+  }, 300);
+}
+```
+
+## Extension Pages
