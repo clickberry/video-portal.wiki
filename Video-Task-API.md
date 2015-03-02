@@ -12,7 +12,7 @@ URL | /api/tasks/{id}/video
 ### Response
 HTTP | Value | Description
 :-- | :-- | :--
-Content-Type | <ul><li>task/video</li><li>task/screenshot</li></ul> | Task type
+Content-Type | task/video | Task type
 
 **Data**
 
