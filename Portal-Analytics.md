@@ -180,3 +180,12 @@ DailyMotionCancels | Long | Quantity of Daily Motion Extension project upload ca
 JwPlayerUploadCancels | Long | Quantity of JW Player Extension project upload cancellations. 
 TotalViews | Long | Quantity of opened project links. 
 EmbeddedViews | Long | Quantity of opened embedded project links. 
+
+## Reporting periods
+| Param Name | Type | Description |
+| :-- | :-- | :-- |
+| DateTime | DateTime | Day (without hours, minutes and seconds), on which is generated StandardReport |
+| LastDay | Report | Filled report for last day |
+| LastWeek | Report | Filled report for last 7 days |
+| LastMonth | Report | Filled report for last 30 days |
+| AllDays | Report | Filled report for all last days |
