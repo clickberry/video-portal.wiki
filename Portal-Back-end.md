@@ -53,3 +53,15 @@ HTTP method: **DELETE** (received url)
 | Result    | String | Result                 | Completed/Failed/Cancelled/Hanging |
 | Message   | String | Error Message.         | <% Error Message %>                |
 | FileHash  | String | Destination file hash. | bda1dad4eca34139b9aed45f64a8b5c4   |
+
+# Supported Media
+
+## Description
+This is documentation section for multimedia formats supported by Portal .NET.
+
+## Overview
+Uploaded multimedia files are processed with MediaInfo library.
+
+## Output
+In dependence on input video resolution, will calculated different output resolutions.
+Coefficient values:
