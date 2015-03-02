@@ -15,7 +15,7 @@ Body | [Register User Data](Register User Data DTO)
 HTTP | Value
 :-- | :--
 [Status Code](Status-Codes) | <ul><li>200</li></ul>
-Body | [User Profile ](User Profile  DTO)
+Body | [User Profile ](User Profile DTO)
 
 # GET
 Gets an user profile information.
@@ -31,7 +31,7 @@ Cookie | cbat
 HTTP | Value
 :-- | :--
 [Status Code](Status-Codes) | <ul><li>200</li></ul>
-Body | [User Profile ](User Profile  DTO)
+Body | [User Profile ](User Profile DTO)
 
 # PUT
 Updates user profile information.
@@ -49,7 +49,7 @@ Body | [Update User Data](Update User Data DTO)
 HTTP | Value
 :-- | :--
 [Status Code](Status-Codes) | <ul><li>200</li></ul>
-Body | [User Profile ](User Profile  DTO)
+Body | [User Profile ](User Profile DTO)
 
 # DELETE
 Deletes an user on Portal.
