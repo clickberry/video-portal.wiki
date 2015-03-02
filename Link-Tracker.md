@@ -5,6 +5,7 @@ It also includes Billing statistics aggregation background service which changes
 
 * [Billing Synchronization](#billing-synchronization)
 * [Link Tracker Api](#link-tracker-api)
+* [Link Tracker Ignore List](#link-tracker-ignore-list)
 
 # Billing Synchronization
 Every minute (`SyncInterval` setting in [Link Tracker Settings](#link-tracker-settings)) billing synchronization service (LinkTracker.BillingSync worker role of the LinkTracker cloud service) updates client's company balance according to company subscriptions data.
@@ -45,3 +46,13 @@ Response format can be changed via Accept HTTP header as follows:
 Accept: application/json
 Accept: application/xml
 ```
+
+# Link Tracker Ignore List
+To prevent bots "clicks" accounting we should filter their user agent strings.
+
+Following User-Agent requests are ignored:
+* facebookexternalhit (Facebook)
+* http://www.facebook.com/externalhit_uatext.php (Facebook)
+* Twitterbot (Twritter)
+* Yahoo! Slurp (Yahoo, comes after link shared on Twitter)
+* http://help.yahoo.com/help/us/ysearch/slurp (Yahoo, comes after link shared on Twitter)
