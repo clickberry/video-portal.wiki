@@ -8,7 +8,14 @@ HTTP | Value | Description
 :-- | :-- | :--
 Method | GET | 
 URL | /api/tasks/{id}/video
+
+### Response
+HTTP | Value
+:-- | :--
 Content-Type | <ul><li>task/video</li><li>task/screenshot</li></ul> | Task type
+
+Value | Example | Description
+:-- | :-- | :--
 SourceUri | E.g., http://blob.cloudapp.net/file.mp4 | Original video uri. 
 MediaContainer | E.g., mp4 | Media container
 VideoCodec | E.g., avc | Video codec
@@ -23,3 +30,6 @@ VideoProfile | E.g., baseline | Video profile
 CopyVideo | <ul><li>true</li><li>false</li></ul> | Defines whether video copy required 
 CopyAudio | <ul><li>true</li><li>false</li></ul> | Defines whether audio copy required 
 ContentType | E.g., video/mp4 | File content type
+
+# PUT
+Updates a specified video task state by worker. This web method requires authentication.
