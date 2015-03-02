@@ -18,6 +18,7 @@ HTTP | Value | Description
 Content-Type | <ul><li>task/video</li><li>task/screenshot</li></ul> | Task type 
 Location | http://{middle-end}/api/tasks/{id}/video | Task data uri 
 
+#### Data
 Value | Example | Description
 :-- | :-- | :--
 TaskId | 213123213345345345 | Task identifier 
