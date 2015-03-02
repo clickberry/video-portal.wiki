@@ -7,7 +7,7 @@ Deletes an user membership.
 HTTP | Value | Description
 :-- | :-- | :--
 Method | DELETE | 
-URL | /api/accounts/profile/memberships/{provider} | `provider` is Int value
+URL | /api/accounts/profile/memberships/{provider} | Where `{provider}` is Int value
 Cookie | [cbat](Authentication#cookies) | 
 
 ### Response
