@@ -12,6 +12,5 @@ This is Portal front-end documentation section.
 * [Portal API DTO](Portal API DTO)
 * [Portal UI Package](Portal UI Package)
 * [Text Search](Text Search)
-* [Use Cases for Client](Use Cases for Client)
 * [Web Pages Structure](Web Pages Structure)
 * [Web Page Views & Actions](Web Page Views & Actions)
