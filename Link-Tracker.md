@@ -7,6 +7,7 @@ It also includes Billing statistics aggregation background service which changes
 * [Link Tracker Api](#link-tracker-api)
 * [Link Tracker Ignore List](#link-tracker-ignore-list)
 * [Link Tracker Settings](#link-tracker-settings)
+* [Link Tracking Diagram](#link-tracking-diagram)
 
 # Billing Synchronization
 Every minute (`SyncInterval` setting in [Link Tracker Settings](#link-tracker-settings)) billing synchronization service (LinkTracker.BillingSync worker role of the LinkTracker cloud service) updates client's company balance according to company subscriptions data.
@@ -70,3 +71,16 @@ Key | Value | Description | Example
 :--- | :--- | :--- | :--- 
 SubscriptionPlans | JSON | Configures billing plans in the billing synchronization service. | `{ 0: { syncPeriodMs: 0, cyclePeriodMs: 0, clickRates: { 0: 0 } }, 1: { syncPeriodMs: 60000, cyclePeriodMs: 2592000000, clickRates: { 0: 0, 10000: 0.1 } }, 2: { syncPeriodMs: 2592000000, cyclePeriodMs: 2592000000, clickRates: { 0: 0, 100000: 0.05, 1000000: 0.01 } }, 3: { syncPeriodMs: 2592000000, cyclePeriodMs: 2592000000, clickRates: { 0: 0, 100000: 0.05, 1000000: 0.01 } } }` <ul><li>`syncPeriodMs` - period in ms to sync balance for subscription type</li><li>`cyclePeriodMs` - period in ms to reset clicks counter for click rates calculation (e.g., new free clicks package each 30 days)</li><li>`clickRates` - price per click in USD cents</li></ul> 
 SyncInterval | Int | Defines daemon synchronization interval in milliseconds. | 60000
+
+# Link Tracking Diagram
+Current section describes navigation process by link.
+
+## Sequence Diagram
+
+## Algorithm
+* If link belongs to **Free** plan, user is redirected to Clickberry Portal video page.
+* If link belongs to **Basic** plan, user is redirected to client's site if one of the following conditions is true (otherwise to Clickberry Portal):
+    * `IsManuallyEnabled` flag is enabled in subscription.
+    * Subscription has trial clicks (automatically updated `HasTrialClicks` flag is enabled). This may occur if new cycle period started and subscription type has configured for trial clicks (see [Billing Synchronization](#billing-synchronization)).
+    * Company balance is positive.
+* **Pro** and **Custom** plans always redirects to client's sites.
