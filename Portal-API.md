@@ -14,7 +14,7 @@ API | Address | Description | Ver. | Apps
 [Social Networks](Social Networks API) | /api/accounts/<br/>networks | Provides a list of available social networks. | 3.2.25 | <ul><li>User SPA</li><li>Client SPA</li></ul> 
 [Profile Memberships](Profile Memberships API) | /api/accounts/profile/ memberships | Provides user memberships management. | 3.4.3 | <ul><li>User SPA</li></ul> 
 [Projects](Projects API) | /api/projects | Provides projects management facilities. | 2.0.0 | <ul><li>User SPA</li><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul> 
-Projects External | /api/projects/external | Provides ability to create external project in one request | 3.2.0 |  
+[Projects External](Projects External API) | /api/projects/external | Provides ability to create external project in one request | 3.2.0 |  
 Project Video | /api/projects/{id}/<br/>video | Provides projects video management. | 2.0.9 | <ul><li>CIC</li><li>Tagger iOS</li></ul> 
 Project Avsx | /api/projects/{id}/<br/>avsx | Provides projects avsx management. | 2.0.9 | <ul><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul> 
 Project Screenshot | /api/projects/{id}/ screenshot | Provides projects screenshot management. | 2.0.9 | <ul><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul> 
