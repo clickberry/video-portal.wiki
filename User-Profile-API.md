@@ -25,7 +25,7 @@ HTTP | Value
 :-- | :--
 Method | GET
 URL | /api/accounts/profile
-Cookie | cbat
+Cookie | [cbat](Authentication#cookies)
 
 ### Response
 HTTP | Value
@@ -42,7 +42,7 @@ HTTP | Value
 Method | PUT
 URL | /api/accounts/profile
 Content-Type | application/x-www-form-urlencoded
-Cookie | cbat
+Cookie | [cbat](Authentication#cookies)
 Body | [Update User Data](Update User Data DTO)
 
 ### Response
@@ -59,7 +59,7 @@ HTTP | Value
 :-- | :--
 Method | GET
 URL | /api/accounts/profile
-Cookie | cbat
+Cookie | [cbat](Authentication#cookies)
 
 ### Response
 HTTP | Value
