@@ -16,3 +16,16 @@ HTTP | Value
 :-- | :--
 [Status Code](Status-Codes) | <ul><li>201</li><li>404</li></ul>
 
+# VALIDATE LINK
+Validates recovery link.
+
+HTTP | Value
+:-- | :--
+Method | POST
+URL | /api/accounts/recovery/validate
+Query | [Link Validation Data](Link Validation Data DTO)
+
+### Response
+HTTP | Value
+:-- | :--
+[Status Code](Status-Codes) | <ul><li>200</li><li>404</li><li>410</li></ul>
