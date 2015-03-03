@@ -1,4 +1,4 @@
-Provides read only access to the example projects.
+Provides read only access to the example projects managed by Examples Manager.
 
 # GET
 Gets an example videos.
