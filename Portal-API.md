@@ -16,7 +16,7 @@ API | Address | Description | Ver. | Apps
 [Projects](Projects API) | /api/projects | Provides projects management facilities. | 2.0.0 | <ul><li>User SPA</li><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul> 
 [Projects External](Projects External API) | /api/projects/external | Provides ability to create external project in one request | 3.2.0 |  
 [Project Video](Project Video API) | /api/projects/{id}/<br/>video | Provides projects video management. | 2.0.9 | <ul><li>CIC</li><li>Tagger iOS</li></ul> 
-Project Avsx | /api/projects/{id}/<br/>avsx | Provides projects avsx management. | 2.0.9 | <ul><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul> 
+[Project Avsx](Project Avsx API) | /api/projects/{id}/<br/>avsx | Provides projects avsx management. | 2.0.9 | <ul><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul> 
 Project Screenshot | /api/projects/{id}/ screenshot | Provides projects screenshot management. | 2.0.9 | <ul><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul> 
 Project External | /api/projects/{id}/ external | Provides external projects management. | 2.0.22 | <ul><li>Extensions</li></ul> 
 Watch | /api/watch | Provides read only access to the aggregated project entities. | 2.0.14 | <ul><li>User SPA</li><li>Examples SPA</li><li>Tagger iOS</li><li>Extensions</li></ul> 
