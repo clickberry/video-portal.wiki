@@ -25,3 +25,15 @@ Body | List of [Role Member](Role Member DTO)
 
 # GET
 Gets an user.
+
+### Request
+HTTP | Value
+:-- | :--
+Method | GET
+URL | /api/users/{id}
+
+### Response
+HTTP | Value
+:-- | :--
+[Status Code](Status-Codes) | <ul><li>200</li><li>404</li></ul>
+Body | [User Info](User Info DTO)
