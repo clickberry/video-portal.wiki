@@ -39,5 +39,5 @@ $filter | String | Filters the results, based on a Boolean condition. e.g., `Nam
 ### Response
 HTTP | Value
 :-- | :--
-[Status Code](Status-Codes) | <ul><li>200</li></ul>
+[Status Code](Status-Codes) | <ul><li>200</li><li>400</li></ul>
 Body | List of [Watch Project](Watch Project DTO)
