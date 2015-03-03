@@ -23,7 +23,7 @@ API | Address | Description | Ver. | Apps
 [Send Email](Send Email API) | /api/email | Provides service for sending emails (tag emails for now) | 2.0.31 | <ul><li>Tagger iOS</li></ul> 
 [Examples](Examples API) | /api/examples | Provides read only access to the example projects. | 2.0.22 | <ul><li>Examples SPA</li><li>Tagger iOS</li></ul> 
 [Files](Files API) | /api/files | Provides file tasks such as adding, getting, editing and deleting files. | 2.0.0 | <ul><li>CIC</li></ul> 
-Roles | /api/roles | Provides portal user's roles management. | 2.0.32 | <ul><li>Admin SPA</li></ul> 
+[Roles](Roles API) | /api/roles | Provides portal user's roles management. | 2.0.32 | <ul><li>Admin SPA</li></ul> 
 Users of Role | /api/roles/{id}/users | Provides list of users for concrete role. | 2.0.32 |  
 User Roles | /api/users/{id}/roles | Provides user roles management. | 2.0.32 | <ul><li>Admin SPA</li></ul> 
 Users | /api/users | Provides list of users. | 2.x | <ul><li>Admin SPA</li></ul> 
