@@ -25,12 +25,6 @@ Method | POST
 URL | /api/watch{?ODataQueryOptions}
 Cookie | [cbat](Authentication#cookies)
 
-### Response
-HTTP | Value
-:-- | :--
-[Status Code](Status-Codes) | <ul><li>200</li></ul>
-Body | List of [Watch Project](Watch Project DTO)
-
 #### ODataQueryOptions
 This API supports [OData query options](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/supporting-odata-query-options).
 
@@ -40,3 +34,10 @@ $top | Int32 | Maximum number of elements to select. | 0 <= value <= 100
 $skip | Int32 | Number of elements to skip. | 0 <= value <= Int32.Max
 $orderby | String | Sorts the results, e.g. `Created desc`. | {Name|Created|HitsCount} [asc|desc]
 $inlinecount | String | Tells server to include into the response total number of items by wrapping results into the object of the following format: `{Items: items, Count: count}` | allpages
+
+
+### Response
+HTTP | Value
+:-- | :--
+[Status Code](Status-Codes) | <ul><li>200</li></ul>
+Body | List of [Watch Project](Watch Project DTO)
