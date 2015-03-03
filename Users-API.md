@@ -10,6 +10,13 @@ Method | GET |
 URL | /api/users | 
 Cookie | [cbat](Authentication#cookies) | SuperAdministrator role
 
+#### Query Parameters
+
+Param | Description | Required 
+:-- | :-- | :-- 
+userName | Get user whose user name contains 'userName' | *True*
+
+
 ### Response
 HTTP | Value
 :-- | :--
