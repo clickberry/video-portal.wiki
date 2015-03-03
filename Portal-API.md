@@ -25,7 +25,7 @@ API | Address | Description | Ver. | Apps
 [Files](Files API) | /api/files | Provides file tasks such as adding, getting, editing and deleting files. | 2.0.0 | <ul><li>CIC</li></ul> 
 [Roles](Roles API) | /api/roles | Provides portal user's roles management. | 2.0.32 | <ul><li>Admin SPA</li></ul> 
 [Users of Role](Users of Role API) | /api/roles/{id}/users | Provides list of users for concrete role. | 2.0.32 |  
-User Roles | /api/users/{id}/roles | Provides user roles management. | 2.0.32 | <ul><li>Admin SPA</li></ul> 
+[User Roles](User Roles API) | /api/users/{id}/roles | Provides user roles management. | 2.0.32 | <ul><li>Admin SPA</li></ul> 
 Users | /api/users | Provides list of users. | 2.x | <ul><li>Admin SPA</li></ul> 
 Push Notifications | /api/notifications | Provides ability to send push notifications. | 2.0.33 | <ul><li>Examples SPA</li></ul> 
 Twitter | /api/social/twitter | Provides ability to communicate with Twitter. | 2.1.0 | <ul><li>Extensions</li></ul> 
