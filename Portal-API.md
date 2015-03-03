@@ -21,7 +21,7 @@ API | Address | Description | Ver. | Apps
 [Project External](Project External API) | /api/projects/{id}/ external | Provides external projects management. | 2.0.22 | <ul><li>Extensions</li></ul> 
 [Watch](Watch API) | /api/watch | Provides read only access to the aggregated project entities. | 2.0.14 | <ul><li>User SPA</li><li>Examples SPA</li><li>Tagger iOS</li><li>Extensions</li></ul> 
 [Send Email](Send Email API) | /api/email | Provides service for sending emails (tag emails for now) | 2.0.31 | <ul><li>Tagger iOS</li></ul> 
-Examples | /api/examples | Provides read only access to the example projects. | 2.0.22 | <ul><li>Examples SPA</li><li>Tagger iOS</li></ul> 
+[Examples](Examples API) | /api/examples | Provides read only access to the example projects. | 2.0.22 | <ul><li>Examples SPA</li><li>Tagger iOS</li></ul> 
 Files | /api/files | Provides file tasks such as adding, getting, editing and deleting files. | 2.0.0 | <ul><li>CIC</li></ul> 
 Roles | /api/roles | Provides portal user's roles management. | 2.0.32 | <ul><li>Admin SPA</li></ul> 
 Users of Role | /api/roles/{id}/users | Provides list of users for concrete role. | 2.0.32 |  
