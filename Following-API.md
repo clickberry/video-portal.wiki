@@ -1,12 +1,14 @@
 # Get User Followings
 Returns users followed by specified user.
 
-#№# Request
+### Request
 
 HTTP | Value 
 :-- | :--
 Method | POST | 
 URL | /api/users/{userId}/following |
+
+### Response
 
 HTTP | Value
 :-- | :--
