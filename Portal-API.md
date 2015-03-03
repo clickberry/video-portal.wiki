@@ -18,7 +18,7 @@ API | Address | Description | Ver. | Apps
 [Project Video](Project Video API) | /api/projects/{id}/<br/>video | Provides projects video management. | 2.0.9 | <ul><li>CIC</li><li>Tagger iOS</li></ul> 
 [Project Avsx](Project Avsx API) | /api/projects/{id}/<br/>avsx | Provides projects avsx management. | 2.0.9 | <ul><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul> 
 [Project Screenshot](Project Screenshot API) | /api/projects/{id}/ screenshot | Provides projects screenshot management. | 2.0.9 | <ul><li>CIC</li><li>Tagger iOS</li><li>Extensions</li></ul> 
-Project External | /api/projects/{id}/ external | Provides external projects management. | 2.0.22 | <ul><li>Extensions</li></ul> 
+[Project External](Project External API) | /api/projects/{id}/ external | Provides external projects management. | 2.0.22 | <ul><li>Extensions</li></ul> 
 Watch | /api/watch | Provides read only access to the aggregated project entities. | 2.0.14 | <ul><li>User SPA</li><li>Examples SPA</li><li>Tagger iOS</li><li>Extensions</li></ul> 
 Send Email | /api/email | Provides service for sending emails (tag emails for now) | 2.0.31 | <ul><li>Tagger iOS</li></ul> 
 Examples | /api/examples | Provides read only access to the example projects. | 2.0.22 | <ul><li>Examples SPA</li><li>Tagger iOS</li></ul> 
