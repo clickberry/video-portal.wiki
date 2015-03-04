@@ -29,3 +29,51 @@ HTTP | Value
 Location | URI for future CSV file (CSV only)
 Body | List of [Admin User](Admin User DTO)
 
+# GET
+Returns user by id.
+
+### Request
+HTTP | Value | Description
+:-- | :-- | :-- 
+Method | GET | 
+URL | /api/admin/users/{id} | 
+Cookie | [cbat](Authentication#cookies) | Roles: Administrator, SuperAdministrator
+
+### Response
+HTTP | Value
+:-- | :--
+[Status Code](Status-Codes) | <ul><li>200</li><li>400</li><li>401</li><li>404</li></ul>
+Location | URI for future CSV file (CSV only)
+Body | [Admin User](Admin User DTO)
+
+# SET-PASSWORD
+Sets a new user password.
+
+### Request
+HTTP | Value | Description
+:-- | :-- | :-- 
+Method | PUT | 
+URL | /api/admin/users/{id} | 
+Content-Type | application/x-www-form-urlencoded | 
+Cookie | [cbat](Authentication#cookies) | SuperAdministrator role
+Body | [Admin Set User Password](Admin Set User Password DTO)
+
+### Response
+HTTP | Value
+:-- | :--
+[Status Code](Status-Codes) | <ul><li>200</li><li>400</li><li>401</li><li>403</li><li>404</li></ul>
+
+# DELETE
+Deletes specified user from the Online Storage.
+
+### Request
+HTTP | Value | Description
+:-- | :-- | :-- 
+Method | DELETE | 
+URL | /api/admin/users/{id} | 
+Cookie | [cbat](Authentication#cookies) | SuperAdministrator role
+
+### Response
+HTTP | Value
+:-- | :--
+[Status Code](Status-Codes) | <ul><li>200</li><li>401</li><li>403</li><li>404</li></ul>
