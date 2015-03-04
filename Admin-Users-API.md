@@ -10,6 +10,18 @@ Method | GET |
 URL | /api/admin/users{?ODataQueryOptions} | 
 Cookie | [cbat](Authentication#cookies) | Roles: Administrator, SuperAdministrator
 
+#### ODataQueryOptions
+This API supports [OData query options](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/supporting-odata-query-options).
+
+Param | Type | Description | Validation
+:-- | :-- | :-- | :-- 
+$top | Int32 | Maximum number of elements to select. | 0 <= value <= 100
+$skip | Int32 | Number of elements to skip. | 0 <= value <= Int32.Max
+$orderby | String | Sorts the results, e.g. `UserName asc`. | {UserName\|Created\|ProductType} [asc\|desc]
+$inlinecount | String | Tells server to include into the response total number of items by wrapping results into the object of the following format: `{Items: items, Count: count}` | allpages
+$filter | String | Filters the results, based on a Boolean condition. e.g., `UserName eq 'Alex'`. Conditions can be concatenated with `and` operator. | {UserName \| Email \| ProductType \| Created} {eq\|lt\|le\|gt\|ge} *Value* 
+$format | String | Defines csv format of the results. Optional parameter. | csv
+
 ### Response
 HTTP | Value
 :-- | :--
