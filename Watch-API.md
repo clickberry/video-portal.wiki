@@ -21,7 +21,7 @@ Gets a current user projects from the Online Storage.
 ### Request
 HTTP | Value
 :-- | :--
-Method | POST
+Method | GET
 URL | /api/watch{?ODataQueryOptions}
 Cookie | [cbat](Authentication#cookies)
 
