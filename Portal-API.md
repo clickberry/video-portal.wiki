@@ -32,7 +32,7 @@ API | Address | Description | Ver. | Apps
 [Facebook](Facebook API) | /api/social/facebook | Provides ability to communicate with Facebook. |  | <ul><li>Extensions</li></ul> 
 [Admin Projects](Admin Projects API) | /api/admin/projects | Provides projects management for admins. | 3.1.0 | <ul><li>Admin SPA</li></ul> 
 [Admin Users](Admin Users API) | /api/admin/users | Provides users management for admins. | 3.1.0 | <ul><li>Admin SPA</li></ul> 
-Admin User Projects | /api/admin/users/<br/>{id}/projects | Provides list of user projects for admins. | 3.1.0 | <ul><li>Admin SPA</li></ul> 
+[Admin User Projects](Admin User Projects API) | /api/admin/users/<br/>{id}/projects | Provides list of user projects for admins. | 3.1.0 | <ul><li>Admin SPA</li></ul> 
 Admin Clients | /api/admin/clients | Provides clients management for administrators. | 3.2.0 | <ul><li>Admin SPA</li></ul> 
 Admin Client Subscriptions | /api/admin/clients/<br/>{id}/subscriptions | Provides client's subscription management. | 3.2.0 | <ul><li>Admin SPA</li></ul> 
 Clients | /api/clients | Provides b2b clients management. | 3.2.0 | <ul><li>Client SPA</li></ul> 
