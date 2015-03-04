@@ -49,7 +49,7 @@ Likes | /api/likes | Provides likes functionality for videos. | 3.3.4 | <ul><li>
 Dislikes | /api/dislikes | Provides dislikes functionality for videos. | 3.3.18 | <ul><li>User SPA</li></ul> 
 Views | /api/views | Provides video views counter functionality. | 3.3.4 | <ul><li>User SPA</li></ul> 
 Trends | /api/watch/trends | Provides trends data for a videos. | 3.3.4 | <ul><li>User SPA</li></ul> 
-Abuse | /api/abuse | Provides abuse reporting functionality for videos. | 3.3.14 | <ul><li>User SPA</li></ul> 
+[Abuse](Abuse API) | /api/abuse | Provides abuse reporting functionality for videos. | 3.3.14 | <ul><li>User SPA</li></ul> 
 [Followers](Followers API) | /api/followers | Provide followers functionality for users. | 3.4.x | <ul><li>User SPA</li></ul> 
 [Following](Following API)| /api/following | Prove following functionality for users. | 3.4.x | <ul><li>User SPA</li></ul> 
 
