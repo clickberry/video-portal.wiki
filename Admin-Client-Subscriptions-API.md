@@ -23,7 +23,7 @@ Changes concrete subscription for specified client.
 HTTP | Value | Description
 :-- | :-- | :-- 
 Method | PUT | 
-URL | /api/admin/clients/{clientId}/subscriptions/{subscriptionId} | 
+URL | /api/admin/clients/{clientId}/ subscriptions/{subscriptionId} | 
 Cookie | [cbat](Authentication#cookies) | Roles: Administrator, SuperAdministrator
 Body | [Admin Client Subscription Update](Admin Client Subscription Update DTO)
 
