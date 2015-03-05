@@ -27,3 +27,35 @@ HTTP | Value
 [Status Code](Status-Codes) | <ul><li>200</li><li>400</li><li>401</li></ul>
 Body | List of [Admin Client](Admin Client DTO)
 
+# GET
+Retrieves client by id.
+
+### Request
+HTTP | Value | Description
+:-- | :-- | :-- 
+Method | GET | 
+URL | /api/admin/clients/{id} | 
+Cookie | [cbat](Authentication#cookies) | Roles: Administrator
+
+### Response
+HTTP | Value
+:-- | :--
+[Status Code](Status-Codes) | <ul><li>200</li><li>400</li><li>401</li><li>404</li></ul>
+Body | [Admin Client](Admin Client DTO)
+
+# PUT
+Changes client by id.
+
+### Request
+HTTP | Value | Description
+:-- | :-- | :-- 
+Method | PUT | 
+URL | /api/admin/clients/{id} | 
+Cookie | [cbat](Authentication#cookies) | Roles: Administrator
+Body | [Admin Client Update](Admin Client Update DTO)
+
+### Response
+HTTP | Value
+:-- | :--
+[Status Code](Status-Codes) | <ul><li>200</li><li>400</li><li>401</li><li>404</li></ul>
+Body | [Admin Client](Admin Client DTO)
