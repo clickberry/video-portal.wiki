@@ -34,7 +34,7 @@ API | Address | Description | Ver. | Apps
 [Admin Users](Admin Users API) | /api/admin/users | Provides users management for admins. | 3.1.0 | <ul><li>Admin SPA</li></ul> 
 [Admin User Projects](Admin User Projects API) | /api/admin/users/<br/>{id}/projects | Provides list of user projects for admins. | 3.1.0 | <ul><li>Admin SPA</li></ul> 
 [Admin Clients](Admin Clients API) | /api/admin/clients | Provides clients management for administrators. | 3.2.0 | <ul><li>Admin SPA</li></ul> 
-Admin Client Subscriptions | /api/admin/clients/<br/>{id}/subscriptions | Provides client's subscription management. | 3.2.0 | <ul><li>Admin SPA</li></ul> 
+[Admin Client Subscriptions](Admin Client Subscriptions API) | /api/admin/clients/<br/>{id}/subscriptions | Provides client's subscription management. | 3.2.0 | <ul><li>Admin SPA</li></ul> 
 Clients | /api/clients | Provides b2b clients management. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Client Payments | /api/clients/payments | Provides functionality for making payments and getting payments history for client company. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Client Charges | /api/clients/charges | Provides functionality for getting charges history for client company. | 3.2.0 | <ul><li>Client SPA</li></ul> 
