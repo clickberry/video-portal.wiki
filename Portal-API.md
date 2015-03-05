@@ -1,5 +1,5 @@
 # Overview
-The following document describes the ASP.NET Portal REST API.
+The following document describes the Portal REST APIs.
 
 # API
 REST API is a conceptual part of Portal. General case of Portal REST API is a business layer back-end model served as a repository for user projects, videos, images and other multimedia data types.
