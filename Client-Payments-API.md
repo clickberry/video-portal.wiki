@@ -26,6 +26,16 @@ Method | GET
 URL | /api/clients/payments{?ODataQueryOptions}
 Cookie | [cbat](Authentication#cookies)
 
+#### ODataQueryOptions
+This API supports [OData query options](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/supporting-odata-query-options).
+
+Param | Type | Description | Validation
+:-- | :-- | :-- | :-- 
+$top | Int32 | Maximum number of elements to select. | Int32.MinValue <= value <= Int32.MaxValue
+$skip | Int32 | Number of elements to skip. | Int32.MinValue <= value <= Int32.MaxValue
+$orderby | String | Sorts the results, e.g. `Date desc`. | {Amount\|Description\|Date} [asc\|desc]
+
+
 ### Response
 HTTP | Value
 :-- | :--
