@@ -37,7 +37,7 @@ API | Address | Description | Ver. | Apps
 [Admin Client Subscriptions](Admin Client Subscriptions API) | /api/admin/clients/<br/>{id}/subscriptions | Provides client's subscription management. | 3.2.0 | <ul><li>Admin SPA</li></ul> 
 [Clients](Clients API) | /api/clients | Provides b2b clients management. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 [Client Payments](Client Payments API) | /api/clients/payments | Provides functionality for making payments and getting payments history for client company. | 3.2.0 | <ul><li>Client SPA</li></ul> 
-Client Charges | /api/clients/charges | Provides functionality for getting charges history for client company. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+[Client Charges](Client Charges API) | /api/clients/charges | Provides functionality for getting charges history for client company. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Client Balance | /api/clients/balance | Provides ability to retrieve accumulative client company balance. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Client Balance Details | /api/clients/balance/ details | Provides ability to retrieve balance details for client company. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Client Subscriptions | /api/clients/<br/>subscriptions | Provides subscription management functionality for clients. | 3.2.0 | <ul><li>Client SPA</li></ul> 
