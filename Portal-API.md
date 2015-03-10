@@ -41,7 +41,7 @@ API | Address | Description | Ver. | Apps
 [Client Balance](Client Balance API) | /api/clients/balance | Provides ability to retrieve accumulative client company balance. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 [Client Balance Details](Client Balance Details API) | /api/clients/balance/ details | Provides ability to retrieve balance details for client company. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 [Client Subscriptions](Client Subscriptions API) | /api/clients/<br/>subscriptions | Provides subscription management functionality for clients. | 3.2.0 | <ul><li>Client SPA</li></ul> 
-Client Subscription Statistics | /api/clients/<br/>subscriptions/{id}/<br/>stats | Provides aggregated by url statistics of redirects for client subscription. | 3.2.0 | <ul><li>Client SPA</li></ul> 
+[Client Subscription Statistics](Client Subscription Statistics API) | /api/clients/<br/>subscriptions/{id}/<br/>stats | Provides aggregated by url statistics of redirects for client subscription. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Client Subscription Url Statistics | /api/clients/<br/>subscriptions/{id}/<br/>stats/url | Provides statistics of redirects for specified url for client subscription. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Client Subscription Statistics by Date | /api/clients/<br/>subscriptions/{id}/<br/>stats/group/date | Provides statistics of redirects grouped by date for subscription or for specific url. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 Comments | /api/projects/{id}/<br/>comments/{cid} | Provides comments tasks such as adding, getting, editing and deleting comments. | 3.2.0 | <ul><li>User SPA</li></ul> 
