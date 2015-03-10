@@ -1,4 +1,4 @@
-# Add User Follower
+# POST
 Follow specified user.
 
 ### Request
@@ -13,7 +13,7 @@ HTTP | Value
 :-- | :--
 [Status Code](Status-Codes) | <ul><li>200</li><li>401</li><li>404</li></ul>
 
-# Get User Followers
+# GET
 Returns user followers.
 
 ### Request
@@ -29,7 +29,7 @@ HTTP | Value
 [Status Code](Status-Codes) | <ul><li>200</li><li>401</li><li>403</li><li>404</li></ul>
 Body | List of [Follower](Follower DTO) objects. | 
 
-# Delete User Follower
+# DELETE
 Unfollow specified user.
 
 HTTP | Value 
