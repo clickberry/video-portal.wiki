@@ -19,7 +19,7 @@ $top | Int32 | Maximum number of elements to select. | 0 < value <= 100
 $skip | Int32 | Number of elements to skip. | 0 < value <= Int32.MaxValue
 $orderby | String | Sorts the results, e.g. `Date desc`. | {Date} [asc\|desc]
 $inlinecount | String | Tells server to include into the response total number of items by wrapping results into the object of the following format: `{Items: items, Count: count}`. | allpages
-$filter | String | Filters the results by one or many properties concatenated by `and` logical operator. | {Date} {eq|lt|le|gt|ge} *Value*
+$filter | String | Filters the results by one or many properties concatenated by `and` logical operator. | {Date} {eq\|lt\|le\|gt\|ge} *Value*
 
 ### Response
 HTTP | Value
