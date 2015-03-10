@@ -27,7 +27,7 @@ Cookie | [cbat](Authentication#cookies) | User role
 HTTP | Value
 :-- | :--
 [Status Code](Status-Codes) | <ul><li>200</li><li>401</li><li>403</li><li>404</li></ul>
-Body | List of [Follower](Follower DTO) objects. | 
+Body | List of [Follower](Follower DTO). | 
 
 # DELETE
 Unfollow specified user.
@@ -42,4 +42,4 @@ Cookie | [cbat](Authentication#cookies) | User role
 HTTP | Value
 :-- | :--
 [Status Code](Status-Codes) | <ul><li>200</li><li>401</li><li>404</li></ul>
-Body | List of [Follower](Follower DTO) objects. | 
+Body | List of [Follower](Follower DTO). | 
