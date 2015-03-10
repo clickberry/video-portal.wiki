@@ -46,7 +46,7 @@ API | Address | Description | Ver. | Apps
 [Client Subscription Grouped by Date Statistics](Client Subscription Grouped by Date Statistics API) | /api/clients/<br/>subscriptions/{id}/<br/>stats/group/date | Provides statistics of redirects grouped by date for subscription or for specific url. | 3.2.0 | <ul><li>Client SPA</li></ul> 
 [Comments](Comments API) | /api/projects/{id}/<br/>comments/{cid} | Provides comments tasks such as adding, getting, editing and deleting comments. | 3.2.0 | <ul><li>User SPA</li></ul> 
 [Likes](Likes API) | /api/likes | Provides likes functionality for videos. | 3.3.4 | <ul><li>User SPA</li></ul> 
-Dislikes | /api/dislikes | Provides dislikes functionality for videos. | 3.3.18 | <ul><li>User SPA</li></ul> 
+[Dislikes](Dislikes API) | /api/dislikes | Provides dislikes functionality for videos. | 3.3.18 | <ul><li>User SPA</li></ul> 
 Views | /api/views | Provides video views counter functionality. | 3.3.4 | <ul><li>User SPA</li></ul> 
 Trends | /api/watch/trends | Provides trends data for a videos. | 3.3.4 | <ul><li>User SPA</li></ul> 
 [Abuse](Abuse API) | /api/abuse | Provides abuse reporting functionality for videos. | 3.3.14 | <ul><li>User SPA</li></ul> 
