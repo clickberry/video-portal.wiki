@@ -1,4 +1,6 @@
-# Add Video Abuse Report
+Provides abuse reporting functionality for videos.
+
+# POST
 Creates new video abuse report.
 
 ### Request
@@ -13,13 +15,13 @@ HTTP | Value
 :-- | :--
 [Status Code](Status-Codes) | <ul><li>200</li><li>401</li><li>404</li></ul>
 
-# Get Abuse Reporters
+# GET
 Returns users who report an abuse for video.
 
 ### Request
 HTTP | Value 
 :-- | :--
-Method | POST | 
+Method | GET | 
 URL | /api/abuse/{projectId}{?ODataQueryOptions} | 
 
 #### ODataQueryOptions
