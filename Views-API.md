@@ -5,7 +5,7 @@ Increments video views counter.
 
 ### Request
 HTTP | Value | Description
-:-- | :--
+:-- | :-- | :--
 Method | POST | 
 URL | /api/views/{projectId} | 
 Cookie | [cbat](Authentication#cookies) | Roles: Unauthenticated, User, Client
