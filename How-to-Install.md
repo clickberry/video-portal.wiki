@@ -23,3 +23,6 @@ Configure Azure account:
 Create [SendGrid](SendGrid) account to send emails.
 
 # Install Dependencies
+Some additional software should be installed to build Portal.
+
+* [Install Git](http://msysgit.github.com/) to clone Clickberry Portal repository to local machine.
