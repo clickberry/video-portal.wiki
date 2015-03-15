@@ -88,10 +88,23 @@ Its a back-end cloud project for video encoding. See [Back-end](Portal-Settings#
 
 Mandatory Settings
 * `BearerToken` - secret key to securely communicate with Middle-end.
-* `BaseUrl` - public base url.
+* `BaseUrl` - Middle-end public url.
+* `PortalUri` - public portal URI (your custom domain name bounded to PortalWeb Front-end cloud service).
+* `MailSettings` - Sengrid account settings.
+* `MongoConnectionString` - connection string for MongoDB database to store primary portal data.
+* `EmailAddressAlerts` - email for alert notifications.
+* `EmailAddressErrors` - email for portal errors.
 
 ## MiddleEnd.Api
 Its a middle-end cloud project for video encoding process coordination. See [Middle-end](Portal-Settings#middle-end) settings description for details and examples.
 
 ![Middle-end settings](../blob/master/wiki/images/how-to-install/middle-end-settings.png?raw=true)
 
+Mandatory Settings
+* `BearerToken` - secret key to securely communicate with Back-end (value must be identical to Back-end value).
+* `PortalUri` - public portal URI (your custom domain name bounded to PortalWeb Front-end cloud service).
+* `MailSettings` - Sengrid account settings.
+* `MongoConnectionString` - connection string for MongoDB database to store primary portal data.
+* `EmailAddressAlerts` - email for alert notifications.
+* `EmailAddressErrors` - email for portal errors.
+* `DefaultAdministrator` - default administrator account for portal in `email;password` format.
