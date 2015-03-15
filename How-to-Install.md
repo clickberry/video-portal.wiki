@@ -17,7 +17,9 @@ Configure Azure account:
 * Create [Azure ACS](Azure ACS) service for authentication.
 * Create [Azure CDN](Azure CDN) service for static files quick delivery.
 * Create [Azure Storage](Azure Storages) for storing binary files such as videos and images.
-* Create [Azure Cloud Services](Azure Cloud Services) for Portal hosting.
+* Create [Azure Cloud Services](Azure Cloud Services) for Portal hosting, configure custom domain name if required and install *SSL* certificate for *https* support.
+* Create Virtual Machine with Ubuntu and install [MongoDB](MongoDB-Configuration).
+* Create 3 Virtual Machines in one subnet with Ubuntu and [install Cassandra](Cassandra-Cluster-Installation-on-Windows-Azure-from-Scratch) for each one.
 
 ## SendGrid
 Create [SendGrid](SendGrid) account to send emails.
@@ -51,6 +53,32 @@ Configure Project Settings for each of cloud Projects:
 
 ## PortalWeb
 Its a front-end cloud project. See [Front-end](Portal-Settings#front-end) settings description for details and examples.
+
+Mandatory Settings
+* `PortalUri` - public portal URI (your custom domain name bounded to PortalWeb Front-end cloud service).
+* `MongoConnectionString` - connection string for MongoDB database to store primary portal data.
+* `CassandraNodes` - cassandra nodes host addresses separated by comma for statistics data.
+* `CassandraPrivateAddresses` - private IP addresses for cassandra nodes (should belong to one subnet).
+* `CassandraUsername` - cassandra user name.
+* `CassandraPassword` - cassandra password.
+
+* `TwitterConsumerKey` - twitter app key.
+* `TwitterConsumerSecret` - twitter app secret.
+* `AcsNamespace` - ACS namespace.
+* `FacebookApplicationId` - facebook app id.
+* `FacebookApplicationSecret` - facebook app secret.
+* `VkApplicationId` - vk app id.
+* `VkApplicationSecret` - vk app secret.
+* `OkApplicationId` - odnoklassniki app id.
+* `OkApplicationSecret` - odnoklassniki app secret.
+* `EmailAddressAlerts` - email for alert notifications.
+* `EmailAddressInfo` - email for info notifications.
+* `EmailAddressSupport` - email for support messages.
+* `EmailAddressErrors` - email for portal errors.
+* `EmailAddressAbuse` - email for abuse reports.
+* `SocialNetwork` - JSON object mapping social network with proper login URL (from ACS).
+* `MailSettings` - Sengrid account settings.
+* `GoogleAnalyticsId` - Google Analytics counter id.
 
 ## Portal.BackEnd.WorkerRole
 Its a back-end cloud project for video encoding. See [Back-end](Portal-Settings#back-end) settings description for details and examples.
