@@ -1,11 +1,11 @@
 This page provides detailed documentation for the Portal installation process.
 
-* Configure Third-Party Services
-* Install Dependencies
-* Clone Repository
-* Open Solution
-* Configure Settings
-* Build & Publish
+* [Configure Third-Party Services](#configure-third-party-services)
+* [Install Dependencies](#install-dependencies)
+* [Clone Repository](#clone-repository)
+* [Open Solution](#open-solution)
+* [Configure Settings](#configure-settings)
+* [Build & Publish](#build-publish)
 
 # Configure Third-Party Services
 To install Clickberry Portal you should create accounts and proper configure third-party services used by the Portal.
