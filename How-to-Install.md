@@ -25,4 +25,8 @@ Create [SendGrid](SendGrid) account to send emails.
 # Install Dependencies
 Some additional software should be installed to build Portal.
 
+* Your local machine should run Microsoft Windows.
 * [Install Git](http://msysgit.github.com/) to clone Clickberry Portal repository to local machine.
+
+# Clone Repository
+Clone Portal [public repository](https://github.com/clickberry/video-portal) to your local machine using Git.
