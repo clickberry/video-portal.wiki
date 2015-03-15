@@ -20,7 +20,7 @@ Portal developers should follow the code style conventions:
 
 *Frameworks & SDKs*:
 * Visual Studio 2013 Update 3
-* [Azure .NET SDK 2.4](http://go.microsoft.com/fwlink/p/?linkid=323510&clcid=0x409)
+* [Azure .NET SDK 2.5](http://go.microsoft.com/fwlink/p/?linkid=323510&clcid=0x409)
 
 ## Local Portal URLs
 When running in Azure Emulator Portal roles should have next URLs:
