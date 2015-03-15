@@ -1,2 +1,25 @@
 This page provides detailed documentation for the Portal installation process.
 
+* Configure Third-Party Services
+* Install Dependencies
+* Clone Repository
+* Open Solution
+* Configure Settings
+* Build & Publish
+
+# Configure Third-Party Services
+To install Clickberry Portal you should create accounts and proper configure third-party services used by the Portal.
+
+## Microsoft Azure
+Go to [official website](http://azure.microsoft.com/) and create an account. You can even try it for free.
+
+Configure Azure account:
+* Create [Azure ACS](Azure ACS) service for authentication.
+* Create [Azure CDN](Azure CDN) service for static files quick delivery.
+* Create [Azure Storage](Azure Storages) for storing binary files such as videos and images.
+* Create [Azure Cloud Services](Azure Cloud Services) for Portal hosting.
+
+## SendGrid
+Create [SendGrid](SendGrid) account to send emails.
+
+# Install Dependencies
