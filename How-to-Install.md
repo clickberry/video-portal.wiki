@@ -54,6 +54,8 @@ Configure Project Settings for each of cloud Projects:
 ## PortalWeb
 Its a front-end cloud project. See [Front-end](Portal-Settings#front-end) settings description for details and examples.
 
+![Front-end settings](../blob/master/wiki/images/how-to-install/front-end-settings.png?raw=true)
+
 Mandatory Settings
 * `PortalUri` - public portal URI (your custom domain name bounded to PortalWeb Front-end cloud service).
 * `MongoConnectionString` - connection string for MongoDB database to store primary portal data.
@@ -61,7 +63,6 @@ Mandatory Settings
 * `CassandraPrivateAddresses` - private IP addresses for cassandra nodes (should belong to one subnet).
 * `CassandraUsername` - cassandra user name.
 * `CassandraPassword` - cassandra password.
-
 * `TwitterConsumerKey` - twitter app key.
 * `TwitterConsumerSecret` - twitter app secret.
 * `AcsNamespace` - ACS namespace.
@@ -83,6 +84,10 @@ Mandatory Settings
 ## Portal.BackEnd.WorkerRole
 Its a back-end cloud project for video encoding. See [Back-end](Portal-Settings#back-end) settings description for details and examples.
 
+![Back-end settings](../blob/master/wiki/images/how-to-install/back-end-settings.png?raw=true)
+
 ## MiddleEnd.Api
 Its a middle-end cloud project for video encoding process coordination. See [Middle-end](Portal-Settings#middle-end) settings description for details and examples.
+
+![Middle-end settings](../blob/master/wiki/images/how-to-install/middle-end-settings.png?raw=true)
 
