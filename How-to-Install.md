@@ -30,3 +30,5 @@ Some additional software should be installed to build Portal.
 
 # Clone Repository
 Clone Portal [public repository](https://github.com/clickberry/video-portal) to your local machine using Git.
+
+![Git Clone](../blob/master/wiki/images/how-to-install/clone.png?raw=true)
