@@ -42,3 +42,19 @@ Open Clickberry Portal solution file
 * Download Azure SDK if required.
 
 ![Git Clone](../blob/master/wiki/images/how-to-install/open-solution.png?raw=true)
+
+# Configure Settings
+Configure Project Settings for each of cloud Projects:
+* PortalWeb
+* Portal.BackEnd.WorkerRole
+* MiddleEnd.Api
+
+## PortalWeb
+Its a front-end cloud project. See [Front-end](Portal-Settings#front-end) settings description for details and examples.
+
+## Portal.BackEnd.WorkerRole
+Its a back-end cloud project for video encoding. See [Back-end](Portal-Settings#back-end) settings description for details and examples.
+
+## MiddleEnd.Api
+Its a middle-end cloud project for video encoding process coordination. See [Middle-end](Portal-Settings#middle-end) settings description for details and examples.
+
