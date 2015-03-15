@@ -31,4 +31,14 @@ Some additional software should be installed to build Portal.
 # Clone Repository
 Clone Portal [public repository](https://github.com/clickberry/video-portal) to your local machine using Git.
 
+![Github](../blob/master/wiki/images/how-to-install/github.png?raw=true)
+
 ![Git Clone](../blob/master/wiki/images/how-to-install/clone.png?raw=true)
+
+# Open Solution
+Open Clickberry Portal solution file
+* Open Visual Studio with **administrator rights**
+* Open solution by navigating to /Source/ClickBerryPortal.sln
+* Download Azure SDK if required.
+
+![Git Clone](../blob/master/wiki/images/how-to-install/solution.png?raw=true)
