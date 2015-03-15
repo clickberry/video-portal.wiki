@@ -108,3 +108,31 @@ Mandatory Settings
 * `EmailAddressAlerts` - email for alert notifications.
 * `EmailAddressErrors` - email for portal errors.
 * `DefaultAdministrator` - default administrator account for portal in `email;password` format.
+
+# Build & Publish
+Build solution and publish to Microsoft Azure.
+
+## Build
+Right-click on the solution at the top and select **Build Solution** item.
+
+![Build solution](../blob/master/wiki/images/how-to-install/build-solution.png?raw=true)
+
+## Publish
+
+* Right-click on the cloud solution project at the bottom and select **Publish** item.
+
+![Publish solution](../blob/master/wiki/images/how-to-install/publish-solution.png?raw=true)
+
+* Sign-in to the Azure Account
+
+![Sign-in](../blob/master/wiki/images/how-to-install/sign-in.png?raw=true)
+
+* Select Azure Cloud Service
+
+![Select cloud service](../blob/master/wiki/images/how-to-install/select-cloud-service.png?raw=true)
+
+* Got to *Advanced* tab and Select Storage Account
+
+![Select storage account](../blob/master/wiki/images/how-to-install/select-storage-account.png?raw=true)
+
+* Click *Next*, review your settings and click *Publish*
