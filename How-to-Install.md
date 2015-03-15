@@ -86,6 +86,10 @@ Its a back-end cloud project for video encoding. See [Back-end](Portal-Settings#
 
 ![Back-end settings](../blob/master/wiki/images/how-to-install/back-end-settings.png?raw=true)
 
+Mandatory Settings
+* `BearerToken` - secret key to securely communicate with Middle-end.
+* `BaseUrl` - public base url.
+
 ## MiddleEnd.Api
 Its a middle-end cloud project for video encoding process coordination. See [Middle-end](Portal-Settings#middle-end) settings description for details and examples.
 
