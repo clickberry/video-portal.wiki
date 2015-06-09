@@ -15,6 +15,7 @@ YouTube Extension | Standalone YouTube Extension | 1.0 | Various | Various | 8 |
 YouTube Extension | YouTube Player Extension | 1.0 | Various | Various | 9 | YouTube Player Extension/1.0 (Windows 7; x86)
 Daily Motion Extension | Daily Motion Extension | 1.0 | Various | Various | 10 | Daily Motion Extension/1.0 (Windows 7; x86)
 JW Player Extension | JW Player Extension | 1.0 | Various | Various | 11 | JW Player Extension/1.0 (Windows 7; x86)
+COE | Clickberry Online Editor | 1.0 | Various | Various | 12 | COE
 
 # Notes
 * Please note that OS and ARCHITECTURE versions for YouTube Extension may be different as it may be launched on variety of platforms.
