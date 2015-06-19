@@ -5,7 +5,6 @@ This is Clickberry Platform product list documentation section.
 > **User-Agent MUST BE:**  
 > <%PRODUCT_NAME%>/<%VERSION%> (<%OS%>; <%ARCHITECTURE%>)
 
-
 Application | Product | Version | OS | Architecture | ProductId | Example User-Agent
 :-- | :-- | :-- | :-- | :-- | :-- | :--
 Other | Other |  |  |  | 0 | Apache-HttpClient/4.1.3 (java 1.5)
