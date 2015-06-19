@@ -2,6 +2,7 @@
 This is Clickberry Platform product list documentation section.
 
 # Format
+User-Agent: <%PRODUCT_NAME%>/<%VERSION%> (<%OS%>; <%ARCHITECTURE%>)
 Application | Product | Version | OS | Architecture | ProductId | Example User-Agent
 :-- | :-- | :-- | :-- | :-- | :-- | :--
 Other | Other |  |  |  | 0 | Apache-HttpClient/4.1.3 (java 1.5)
