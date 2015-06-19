@@ -2,8 +2,7 @@
 This is Clickberry Platform product list documentation section.
 
 # Format
-**User-Agent MUST BE:**  
-
+> **User-Agent MUST BE:**  
 > <%PRODUCT_NAME%>/<%VERSION%> (<%OS%>; <%ARCHITECTURE%>)
 
 
